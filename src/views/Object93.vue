@@ -1,5 +1,5 @@
 <template>
-  <div class="object93-page object-page" id="top" :class="{ 'is-photo-modal': photoModalOpen }">
+  <div class="object93-page object-page" id="top">
     <header class="site-header">
       <router-link class="brand" to="/l93" aria-label="На главную">
         <img class="brand-mark" src="@/assets/images/l93/logo.png" alt="Открываю Ямал">
@@ -43,11 +43,7 @@
       </section>
 
       <section class="object-hero-photo" v-if="object && object.images && object.images.length">
-        <img
-          :src="object.images[0].url"
-          :alt="objectTitle"
-          @click="openHeroPhoto"
-        >
+        <img :src="object.images[0].url" :alt="objectTitle">
       </section>
 
       <section class="object-story" v-if="object && object.description">
@@ -74,45 +70,13 @@
         </div>
 
         <div class="object-slider">
-          <div
-            ref="photoFrame"
-            class="object-slider-frame"
-            :class="{
-              'is-draggable': galleryPhotos.length > 1,
-              'is-dragging': photoDragging,
-            }"
-            @pointerdown="onPhotoPointerDown"
-            @pointermove="onPhotoPointerMove"
-            @pointerup="onPhotoPointerUp"
-            @pointercancel="onPhotoPointerUp"
-            @lostpointercapture="onPhotoPointerUp"
-          >
-            <div
-              class="object-slider-track"
-              :style="photoTrackStyle"
-              @transitionend="onPhotoTransitionEnd"
-              @dragstart.prevent
-            >
-              <div class="object-slider-slide">
-                <img :src="galleryPhotoAt(-1).url" alt="" draggable="false">
-              </div>
-              <div class="object-slider-slide">
-                <img
-                  :src="galleryPhotos[photoIndex].url"
-                  :alt="galleryPhotos[photoIndex].source || objectTitle"
-                  draggable="false"
-                >
-              </div>
-              <div class="object-slider-slide">
-                <img :src="galleryPhotoAt(1).url" alt="" draggable="false">
-              </div>
-            </div>
+          <div class="object-slider-frame">
+            <img :src="galleryPhotos[photoIndex].url" :alt="galleryPhotos[photoIndex].source || objectTitle">
             <button
               v-if="galleryPhotos.length > 1"
               class="object-slider-nav prev"
               type="button"
               aria-label="Предыдущее фото"
-              @pointerdown.stop
               @click="prevPhoto"
             >←</button>
             <button
@@ -120,7 +84,6 @@
               class="object-slider-nav next"
               type="button"
               aria-label="Следующее фото"
-              @pointerdown.stop
               @click="nextPhoto"
             >→</button>
           </div>
@@ -135,24 +98,6 @@
               @click="photoIndex = i"
             ></button>
           </div>
-        </div>
-      </section>
-
-      <section class="object-panorama" v-if="object && object.panorama">
-        <div class="panorama-title">
-          <h2>Панорама объекта</h2>
-          <p>Июнь 2022 года</p>
-        </div>
-
-        <div class="object-panorama-frame">
-          <iframe
-            v-if="panoramaSrc"
-            :src="panoramaSrc"
-            title="Панорама объекта"
-            allowfullscreen
-            allow="fullscreen; accelerometer; gyroscope; xr-spatial-tracking"
-          ></iframe>
-          <div v-else class="object-panorama-html" v-html="object.panorama"></div>
         </div>
       </section>
 
@@ -195,43 +140,6 @@
     <footer class="site-footer">
       <p><strong>© 2024-26</strong> Историко-культурный проект «Открываю Ямал»</p>
     </footer>
-
-    <div
-      v-if="photoModalOpen && galleryPhotos[photoIndex]"
-      class="photo-modal"
-      role="dialog"
-      aria-modal="true"
-      aria-label="Просмотр фотографии"
-      @click.self="closePhotoModal"
-    >
-      <button
-        class="photo-modal-close"
-        type="button"
-        aria-label="Закрыть"
-        @click="closePhotoModal"
-      >×</button>
-      <button
-        v-if="galleryPhotos.length > 1"
-        class="photo-modal-nav prev"
-        type="button"
-        aria-label="Предыдущее фото"
-        @click="prevPhoto"
-      >←</button>
-      <figure class="photo-modal-figure">
-        <img
-          :src="galleryPhotos[photoIndex].url"
-          :alt="galleryPhotos[photoIndex].source || objectTitle"
-        >
-        <figcaption v-if="galleryPhotos[photoIndex].source">{{ galleryPhotos[photoIndex].source }}</figcaption>
-      </figure>
-      <button
-        v-if="galleryPhotos.length > 1"
-        class="photo-modal-nav next"
-        type="button"
-        aria-label="Следующее фото"
-        @click="nextPhoto"
-      >→</button>
-    </div>
   </div>
 </template>
 
@@ -243,17 +151,6 @@ export default {
     return {
       menuOpen: false,
       photoIndex: 0,
-      photoDragX: 0,
-      photoDragging: false,
-      photoPending: false,
-      photoSettling: false,
-      photoSkipTransition: false,
-      photoSlideTo: 0,
-      photoPointerId: null,
-      photoStartX: 0,
-      photoStartY: 0,
-      photoFrameWidth: 0,
-      photoModalOpen: false,
     }
   },
 
@@ -266,13 +163,6 @@ export default {
     },
     galleryPhotos() {
       return (this.object && this.object.images) || []
-    },
-    panoramaSrc() {
-      const panorama = this.object && this.object.panorama
-      if (typeof panorama !== 'string') return ''
-      const value = panorama.trim()
-      if (!value || value.charAt(0) === '<') return ''
-      return value
     },
     campObjects() {
       return this.$store.state.objects.filter(item => String(item.id).startsWith('93-'))
@@ -289,12 +179,6 @@ export default {
         ? this.campObjects[this.objectIndex + 1]
         : null
     },
-    photoTrackStyle() {
-      return {
-        transform: `translate3d(calc(-100% + ${this.photoDragX}px), 0, 0)`,
-        transition: (this.photoDragging || this.photoSkipTransition) ? 'none' : 'transform .28s ease',
-      }
-    },
   },
 
   created() {
@@ -305,20 +189,16 @@ export default {
     this.ensureFont()
     document.body.classList.add('object93-body')
     this.scrollTop()
-    window.addEventListener('keydown', this.onPhotoKeydown)
   },
 
   watch: {
     $route() {
-      this.closePhotoModal()
       this.resetGallery()
       this.scrollTop()
     },
   },
 
   beforeDestroy() {
-    window.removeEventListener('keydown', this.onPhotoKeydown)
-    this.closePhotoModal()
     document.body.classList.remove('object93-body')
   },
 
@@ -338,131 +218,12 @@ export default {
     },
     resetGallery() {
       this.photoIndex = this.galleryPhotos.length > 1 ? 1 : 0
-      this.resetPhotoDrag()
-    },
-    galleryPhotoAt(offset) {
-      const photos = this.galleryPhotos
-      if (!photos.length) return { url: '', source: '' }
-      const i = (this.photoIndex + offset + photos.length * 10) % photos.length
-      return photos[i]
-    },
-    resetPhotoDrag() {
-      this.photoDragX = 0
-      this.photoDragging = false
-      this.photoPending = false
-      this.photoSettling = false
-      this.photoSkipTransition = false
-      this.photoSlideTo = 0
-      this.photoPointerId = null
     },
     prevPhoto() {
-      if (this.photoSettling || this.photoDragging) return
       this.photoIndex = (this.photoIndex + this.galleryPhotos.length - 1) % this.galleryPhotos.length
     },
     nextPhoto() {
-      if (this.photoSettling || this.photoDragging) return
       this.photoIndex = (this.photoIndex + 1) % this.galleryPhotos.length
-    },
-    openPhotoModal() {
-      if (!this.galleryPhotos[this.photoIndex]) return
-      this.photoModalOpen = true
-      document.body.style.overflow = 'hidden'
-    },
-    openHeroPhoto() {
-      this.photoIndex = 0
-      this.openPhotoModal()
-    },
-    closePhotoModal() {
-      this.photoModalOpen = false
-      document.body.style.overflow = ''
-    },
-    onPhotoKeydown(e) {
-      if (!this.photoModalOpen) return
-      if (e.key === 'Escape') this.closePhotoModal()
-      if (e.key === 'ArrowLeft') this.prevPhoto()
-      if (e.key === 'ArrowRight') this.nextPhoto()
-    },
-    onPhotoPointerDown(e) {
-      if (this.photoSettling || this.photoModalOpen) return
-      if (e.pointerType === 'mouse' && e.button !== 0) return
-      if (e.target.closest('button')) return
-      this.photoPointerId = e.pointerId
-      this.photoStartX = e.clientX
-      this.photoStartY = e.clientY
-      this.photoFrameWidth = this.$refs.photoFrame ? this.$refs.photoFrame.clientWidth : 0
-      this.photoPending = true
-      this.photoDragging = false
-      this.photoDragX = 0
-    },
-    onPhotoPointerMove(e) {
-      if (e.pointerId !== this.photoPointerId) return
-      const dx = e.clientX - this.photoStartX
-      const dy = e.clientY - this.photoStartY
-      if (this.photoPending) {
-        if (this.galleryPhotos.length < 2) return
-        if (Math.abs(dx) < 8 && Math.abs(dy) < 8) return
-        if (Math.abs(dy) > Math.abs(dx)) {
-          this.photoPending = false
-          this.photoPointerId = null
-          return
-        }
-        this.photoPending = false
-        this.photoDragging = true
-        if (this.$refs.photoFrame && this.$refs.photoFrame.setPointerCapture) {
-          this.$refs.photoFrame.setPointerCapture(e.pointerId)
-        }
-      }
-      if (!this.photoDragging) return
-      this.photoDragX = dx
-    },
-    onPhotoPointerUp(e) {
-      if (this.photoPointerId == null) return
-      if (e && e.pointerId != null && e.pointerId !== this.photoPointerId) return
-      this.photoPending = false
-      this.photoPointerId = null
-      if (!this.photoDragging) {
-        if (e && e.type === 'pointerup') this.openPhotoModal()
-        return
-      }
-      this.photoDragging = false
-      const width = this.photoFrameWidth || (this.$refs.photoFrame && this.$refs.photoFrame.clientWidth) || 1
-      const threshold = Math.max(48, width * 0.18)
-      let dir = 0
-      if (this.photoDragX <= -threshold) dir = 1
-      else if (this.photoDragX >= threshold) dir = -1
-      const target = -dir * width
-      if (dir === 0 && Math.abs(this.photoDragX) < 1) return
-      this.photoSlideTo = dir
-      if (Math.abs(this.photoDragX - target) < 1) {
-        this.commitPhotoSnap()
-        return
-      }
-      this.$nextTick(() => {
-        if (this.$refs.photoFrame) this.$refs.photoFrame.offsetWidth
-        this.photoSettling = true
-        this.photoDragX = target
-      })
-    },
-    commitPhotoSnap() {
-      const n = this.galleryPhotos.length
-      if (n && this.photoSlideTo === 1) {
-        this.photoIndex = (this.photoIndex + 1) % n
-      } else if (n && this.photoSlideTo === -1) {
-        this.photoIndex = (this.photoIndex + n - 1) % n
-      }
-      this.photoSettling = false
-      this.photoSlideTo = 0
-      this.photoSkipTransition = true
-      this.photoDragX = 0
-      this.$nextTick(() => {
-        if (this.$refs.photoFrame) this.$refs.photoFrame.offsetWidth
-        this.photoSkipTransition = false
-      })
-    },
-    onPhotoTransitionEnd(e) {
-      if (e.target !== e.currentTarget) return
-      if (!this.photoSettling) return
-      this.commitPhotoSnap()
     },
   },
 }
@@ -494,14 +255,6 @@ export default {
   background-color: transparent !important;
   border-color: transparent !important;
 }
-
-.object93-page .location-map iframe,
-.object93-page .object-panorama-frame iframe {
-  width: 100%;
-  height: 100%;
-  border: 0;
-  display: block;
-}
 </style>
 
 <style scoped>
@@ -524,10 +277,6 @@ export default {
   min-height: 100vh;
   width: 100%;
   overflow-x: hidden;
-}
-
-.object93-page.is-photo-modal {
-  overflow: visible;
 }
 
 .object93-page *,
@@ -752,7 +501,6 @@ export default {
   height: 100%;
   object-fit: cover;
   display: block;
-  cursor: zoom-in;
 }
 
 .photo-placeholder {
@@ -861,7 +609,6 @@ export default {
 
 .story-label h2,
 .gallery-title h2,
-.panorama-title h2,
 .plan-copy h2,
 .location-copy h2 {
   font-size: clamp(36px, 4vw, 58px);
@@ -892,28 +639,6 @@ export default {
   padding: 115px 0;
 }
 
-.object-panorama {
-  padding: 0 0 115px;
-}
-
-.panorama-title {
-  margin-bottom: 28px;
-}
-
-.panorama-title p {
-  margin: 12px 0 0;
-  color: #777;
-  font-size: 15px;
-}
-
-.object-panorama-frame,
-.object-panorama-html {
-  height: 480px;
-  position: relative;
-  overflow: hidden;
-  background: #6f7865;
-}
-
 .gallery-title {
   display: flex;
   justify-content: space-between;
@@ -926,30 +651,6 @@ export default {
   height: 430px;
   overflow: hidden;
   background: #6f7865;
-  touch-action: pan-y;
-  user-select: none;
-  cursor: zoom-in;
-}
-
-.object-slider-frame.is-draggable {
-  cursor: grab;
-}
-
-.object-slider-frame.is-dragging {
-  cursor: grabbing;
-}
-
-.object-slider-track {
-  display: flex;
-  height: 100%;
-  width: 100%;
-  will-change: transform;
-}
-
-.object-slider-slide {
-  flex: 0 0 100%;
-  width: 100%;
-  height: 100%;
 }
 
 .object-slider-frame img {
@@ -957,8 +658,6 @@ export default {
   height: 100%;
   object-fit: cover;
   display: block;
-  pointer-events: none;
-  -webkit-user-drag: none;
 }
 
 .object-slider-nav {
@@ -975,7 +674,6 @@ export default {
   display: grid;
   place-items: center;
   transition: .2s;
-  z-index: 1;
 }
 
 .object-slider-nav:hover {
@@ -1016,85 +714,6 @@ export default {
 
 .object-slider-dots button.active {
   background: var(--navy);
-}
-
-.photo-modal {
-  position: fixed;
-  inset: 0;
-  z-index: 2000;
-  background: rgba(20, 27, 49, .94);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 72px 80px 56px;
-}
-
-.photo-modal-figure {
-  margin: 0;
-  max-width: 100%;
-  max-height: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 14px;
-}
-
-.photo-modal-figure img {
-  max-width: 100%;
-  max-height: calc(100vh - 140px);
-  width: auto;
-  height: auto;
-  object-fit: contain;
-  display: block;
-}
-
-.photo-modal-figure figcaption {
-  color: #c5ccd7;
-  font-size: 12px;
-  text-align: center;
-  max-width: 80vw;
-}
-
-.photo-modal-close,
-.photo-modal-nav {
-  position: absolute;
-  border: 0;
-  background: var(--navy);
-  color: #fff;
-  cursor: pointer;
-  display: grid;
-  place-items: center;
-  transition: .2s;
-}
-
-.photo-modal-close:hover,
-.photo-modal-nav:hover {
-  background: var(--blue);
-}
-
-.photo-modal-close {
-  top: 18px;
-  right: 18px;
-  width: 44px;
-  height: 44px;
-  font-size: 28px;
-  line-height: 1;
-}
-
-.photo-modal-nav {
-  top: 50%;
-  transform: translateY(-50%);
-  width: 44px;
-  height: 44px;
-  font-size: 20px;
-}
-
-.photo-modal-nav.prev {
-  left: 18px;
-}
-
-.photo-modal-nav.next {
-  right: 18px;
 }
 
 .archive-1 {
@@ -1291,10 +910,17 @@ export default {
 }
 
 .location-map {
-  height: 400px;
+  height: 390px;
   position: relative;
   overflow: hidden;
   background: #bdc5b2;
+}
+
+.location-map iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
 }
 
 .location-pin {
@@ -1471,17 +1097,6 @@ export default {
     padding-bottom: 75px;
   }
 
-  .object-panorama {
-    padding-bottom: 75px;
-  }
-
-  .object-panorama-frame,
-  .object-panorama-html {
-    height: 70vw;
-    min-height: 320px;
-    max-height: 480px;
-  }
-
   .gallery-title {
     display: block;
   }
@@ -1529,11 +1144,7 @@ export default {
   }
 
   .location-map {
-    height: 70vw;
-    min-height: 420px;
-    max-height: 560px;
-    margin-left: -7vw;
-    margin-right: -7vw;
+    height: 300px;
   }
 
   .object-pagination {
@@ -1554,36 +1165,6 @@ export default {
   .pagination-next {
     grid-column: 2;
     grid-row: 2;
-  }
-
-  .photo-modal {
-    padding: 64px 16px 24px;
-  }
-
-  .photo-modal-close {
-    top: 12px;
-    right: 12px;
-    width: 36px;
-    height: 36px;
-    font-size: 24px;
-  }
-
-  .photo-modal-nav {
-    width: 36px;
-    height: 36px;
-    font-size: 16px;
-  }
-
-  .photo-modal-nav.prev {
-    left: 8px;
-  }
-
-  .photo-modal-nav.next {
-    right: 8px;
-  }
-
-  .photo-modal-figure img {
-    max-height: calc(100vh - 120px);
   }
 }
 </style>
