@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="/faviconE.ico">
+<title>Каталог карт — Север Западной Сибири</title>
+<style>__LEAFLET_CSS__.registration-warning{font-size:12px;line-height:1.4;color:#87531c;background:#fff3da;border-left:3px solid #b77a31;padding:7px 10px;margin:8px 0 0}#map-panel.is-expanded .registration-warning{font-size:11px;margin-top:5px;padding:4px 8px}</style>
+<style>
+:root{font-family:Segoe UI,Arial,sans-serif;color:#20343a;background:#f3f5f1;font-size:15px;color-scheme:light;--line:#d9e0d9;--green:#185f54;--muted:#5b706f}
+*{box-sizing:border-box}body{margin:0}a{color:#126c63;text-underline-offset:3px}button,input,select{font:inherit}button,a,input,select{touch-action:manipulation}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #d69235;outline-offset:3px}button{cursor:pointer}button:disabled{cursor:default;opacity:.5}button,.button{border:1px solid #c4d2cb;border-radius:7px;padding:9px 13px;background:#fff;color:#254e48;text-decoration:none;display:inline-block}button:hover,.button:hover{background:#edf5ef}button.primary,.button.primary{background:var(--green);border-color:var(--green);color:white}button.primary:hover,.button.primary:hover{background:#114b42}.wrap{width:min(1560px,100%);margin:auto;padding:0 28px}
+header{background:#193e3a;color:#fff;padding:22px 0 26px}.topline{display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:13px;color:#ccded5}.topline a{color:#e5eee8}.eyebrow{letter-spacing:.1em;text-transform:uppercase;font-size:11px;font-weight:650}h1{font-size:30px;font-weight:600;letter-spacing:-.02em;line-height:1.2;margin:20px 0 9px}header p{margin:0;line-height:1.6;color:#d0ded6;max-width:970px}.bounds{font-variant-numeric:tabular-nums;font-size:13px;color:#e6cfa7;margin-top:9px}
+main.wrap{padding-top:20px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:10px}.filters{padding:17px 18px;margin-bottom:16px}.fields{display:grid;grid-template-columns:minmax(190px,1.6fr) minmax(135px,1fr) minmax(160px,1fr) minmax(160px,1fr) 90px 90px;gap:12px}.field{display:flex;flex-direction:column;gap:6px;font-size:12px;color:#526963;min-width:0}input[type=search],input[type=number],select{border:1px solid #bfcec6;background:#fff;border-radius:6px;min-height:39px;width:100%;min-width:0;padding:7px 9px;color:#243f38}input[type=checkbox]{accent-color:var(--green);width:16px;height:16px;vertical-align:middle;margin:0 6px 0 0}.filter-bottom{display:flex;flex-wrap:wrap;align-items:center;gap:11px 20px;margin-top:15px;font-size:13px}.presets{display:flex;gap:7px;flex-wrap:wrap;margin-left:auto}.presets button{font-size:12px;padding:7px 10px}.check{display:inline-flex;align-items:center}.filter-error{color:#a63628;margin:10px 0 0;font-size:13px}.filter-error:empty{display:none}
+.map-grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(340px,1fr);gap:16px;align-items:stretch}.map-shell{overflow:hidden}.map-toolbar{padding:11px 13px;display:flex;align-items:center;flex-wrap:wrap;gap:9px;border-bottom:1px solid var(--line);font-size:13px}.map-toolbar button{padding:7px 9px;font-size:12px}.map-toolbar .check{margin-left:auto}#map{height:405px;background:#e0e9e1}.map-caption{padding:10px 13px;font-size:12px;line-height:1.45;color:var(--muted)}.legend{display:flex;flex-wrap:wrap;gap:6px 17px;margin-bottom:7px}.legend span:before{content:"";display:inline-block;width:14px;height:3px;background:var(--c);vertical-align:middle;margin-right:5px}.point-status{padding-top:8px;border-top:1px solid #e4e9e4}.city{font:12px Segoe UI,Arial,sans-serif;color:#174039;border:0;background:#fffffff0;padding:2px 5px;box-shadow:0 1px 3px #0002}.leaflet-tooltip.city:before{display:none}.leaflet-control-layers-toggle{background-image:none!important;display:grid;place-items:center}.leaflet-control-layers-toggle:after{content:"▱";font-size:29px;color:#365c4d}.leaflet-control-attribution{font-size:10px}.detail{padding:21px;max-height:555px;overflow:auto;min-width:0}.detail h2{font-size:21px;line-height:1.35;font-weight:600;margin:0 0 13px}.detail p{font-size:14px;line-height:1.55;margin:12px 0;color:#456158}.detail .meta{font-size:12px;color:#67766d}.detail .cta{display:flex;flex-wrap:wrap;gap:8px;margin:15px 0}.detail .cta a{font-size:13px}.detail dl{display:grid;grid-template-columns:112px minmax(0,1fr);gap:8px 14px;font-size:13px;margin:16px 0}.detail dt{color:var(--muted)}.detail dd{margin:0;overflow-wrap:anywhere}.detail hr{border:0;border-top:1px solid var(--line);margin:17px 0}.detail ul{font-size:13px;padding-left:20px;line-height:1.6}.detail img{width:100%;height:auto;display:block;margin-top:9px;border:1px solid var(--line)}.pill{display:inline-block;font-size:11px;border-radius:20px;padding:4px 8px;background:#eef3ed;margin-right:6px;margin-bottom:5px;color:#466256}.pill.warn{background:#fff1da;color:#8f5f1b}.feature-buttons{display:grid;gap:9px;margin-top:19px}.feature-buttons button{text-align:left;padding:12px}.feature-buttons small{display:block;color:var(--muted);margin-top:4px;font-size:12px}
+.results{margin-top:19px;overflow:hidden}.result-head{display:flex;justify-content:space-between;align-items:center;gap:15px;padding:17px 18px;border-bottom:1px solid var(--line)}.result-head h2{font-size:18px;margin:0;font-weight:600}.result-head p{font-size:12px;color:var(--muted);margin:5px 0 0}.result-head select{font-size:12px;width:auto;min-height:34px}.table-scroll{max-height:660px;overflow:auto}table{border-collapse:collapse;width:100%;font-size:13px}th{text-align:left;font-weight:500;background:#f4f7f2;color:#547062;position:sticky;top:0;z-index:1}th,td{padding:13px 15px;border-bottom:1px solid #e4eae3;vertical-align:top}th:first-child{width:41%}td:nth-child(2),td:nth-child(3){min-width:110px}td:nth-child(4){white-space:nowrap}tbody tr{transition:background .1s}tbody tr:hover{background:#f5f9f5}tbody tr.selected{background:#e9f3eb;box-shadow:inset 3px 0 #216b54}.title-button{font:inherit;font-size:14px;font-weight:600;line-height:1.4;color:#1d5546;padding:0;border:0;text-align:left;background:transparent}.title-button:hover{background:transparent;text-decoration:underline}.row-sub{font-size:11px;color:var(--muted);line-height:1.5;margin-top:5px}.row-label{font-size:11px;color:#8f5f1b;display:block;margin-top:5px}.source-link{font-size:12px}.empty{padding:28px;color:var(--muted);line-height:1.6}.empty[hidden]{display:none}
+.audit{margin:20px 0;padding:0 19px}.audit>summary{font-size:15px;font-weight:600;padding:17px 0;cursor:pointer}.audit p,.audit li{font-size:13px;line-height:1.6;color:#526c60}.audit ul{padding-left:20px}.audit .audit-sources{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}.audit h3{font-size:14px;margin-bottom:5px}.exports{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;align-items:center;margin:19px 0 30px;font-size:12px;color:var(--muted)}.exports a{margin-right:15px}.fatal{background:#fff0e6;padding:20px;color:#833923;border-radius:8px}.noscript{padding:20px}
+.overlay-controls{padding:13px 15px;border-bottom:1px solid var(--line);background:#f6faf5}.overlay-choice{display:flex;align-items:end;gap:10px}.overlay-choice .field{flex:1}.overlay-choice button{font-size:12px;white-space:nowrap;min-height:39px}.opacity-control{display:grid;grid-template-columns:auto minmax(100px,1fr) 42px;align-items:center;gap:12px;font-size:13px;margin-top:13px}.opacity-control input{width:100%;accent-color:#18614e;margin:0;cursor:ew-resize}.opacity-control output{font-variant-numeric:tabular-nums;text-align:right}.opacity-help{display:flex;justify-content:space-between;font-size:10px;color:var(--muted);margin-top:5px}.overlay-status{font-size:12px;line-height:1.5;margin:9px 0 0;color:#547260;min-height:18px}.overlay-status[data-state=error],.overlay-status[data-state=unavailable]{color:#8b5d24}.overlay-badge{display:inline-block;color:#1b7656;font-size:11px;margin-top:5px}.detail{max-height:720px}.leaflet-historicalRaster-pane{pointer-events:none}.overlay-controls select{font-size:13px}.opacity-title{display:flex;align-items:center;gap:5px}.overlay-source-note{font-size:11px;color:var(--muted);margin:5px 0 0;line-height:1.5}
+.detail-warning{background:#fff1d7;border:1px solid #e3c283;border-radius:6px;padding:10px 12px;margin-top:10px;color:#79521f;font-size:13px;line-height:1.5}.detail-warning[hidden],.lake-check[hidden]{display:none}.detail-warning p{margin:0}.detail-warning button{font-size:12px;padding:6px 10px;margin-top:8px}.lake-check{padding:8px 13px;border-bottom:1px solid var(--line);font-size:12px;display:flex;flex-wrap:wrap;gap:8px 15px;align-items:center}.lake-check .check{color:#9d3324}.lake-check a{font-size:11px}
+@media(max-width:760px){.field.date-type-field{grid-column:span 2}.overlay-controls{padding:12px}.overlay-choice{display:block}.overlay-choice button{margin-top:9px;min-height:32px}.opacity-control{gap:8px;font-size:12px;grid-template-columns:auto minmax(90px,1fr) 36px}.detail{max-height:none}.overlay-choice select{max-width:100%}}
+@media(min-width:1500px){#map{height:440px}.detail{max-height:590px}}
+@media(max-width:1100px){.fields{grid-template-columns:repeat(4,minmax(0,1fr))}.field:first-child{grid-column:span 2}.map-grid{grid-template-columns:minmax(0,1.15fr) minmax(300px,1fr)}.presets{margin-left:0}th,td{padding:12px 10px}.wrap{padding:0 20px}}
+@media(max-width:760px){.wrap{padding:0 13px}header{padding:17px 0 23px}h1{font-size:25px;margin-top:17px}.topline{align-items:flex-start;font-size:11px}.topline a{max-width:130px;text-align:right}header p{font-size:13px}.bounds{font-size:12px}main.wrap{padding-top:13px}.fields{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.filters{padding:14px}.field:first-child{grid-column:span 2}.map-grid{grid-template-columns:1fr}.map-toolbar{gap:8px;font-size:12px}.map-toolbar .check{margin-left:0}#map{height:335px}.detail{max-height:none;padding:18px}.detail h2{font-size:19px}.feature-buttons{grid-template-columns:1fr}.result-head{align-items:flex-start;padding:14px}.result-head h2{font-size:17px}.result-head select{max-width:142px}thead{display:none}table,tbody,tr,td{display:block;width:100%}tbody tr{padding:13px 14px;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:8px 14px}td{border:0;padding:0;font-size:12px;min-width:0!important}td:first-child{grid-column:1/-1;margin-bottom:3px}td:last-child{grid-column:1/-1}td[data-label]:before{content:attr(data-label);display:block;font-size:10px;color:var(--muted);margin-bottom:3px}.table-scroll{max-height:710px}.audit .audit-sources{grid-template-columns:1fr}.audit{padding:0 15px}.exports{line-height:2}.detail dl{grid-template-columns:95px 1fr}}
+html.map-expanded-open,html.map-expanded-open body{overflow:hidden}
+#fullscreen-map{font-weight:600;border-color:#7fa796;background:#eff7ef}
+#map-panel.is-expanded{position:fixed;inset:0;z-index:10000;width:100vw;height:100vh;height:100dvh;max-width:none;margin:0;border:0;border-radius:0;background:white;display:flex;flex-direction:column;overflow:hidden}
+#map-panel::backdrop{background:white}
+#map-panel.is-expanded>#map{flex:1 1 0;min-height:160px;height:auto!important;width:100%}
+#map-panel.is-expanded>.map-toolbar,#map-panel.is-expanded>.overlay-controls,#map-panel.is-expanded>.lake-check,#map-panel.is-expanded>.map-caption{flex:0 0 auto}
+#map-panel.is-expanded .overlay-status[data-state=loaded],#map-panel.is-expanded .overlay-source-note,#map-panel.is-expanded .legend{display:none}
+#map-panel.is-expanded .overlay-controls{padding:10px 12px}
+#map-panel.is-expanded .map-caption{padding:5px 12px;font-size:11px}
+#map-panel.is-expanded .point-status{border:0;padding-top:0}
+@media(max-height:620px){
+ #map-panel.is-expanded .opacity-help{display:none}
+ #map-panel.is-expanded .overlay-controls{padding:7px 12px}
+ #map-panel.is-expanded .map-toolbar{padding:6px 10px}
+ #map-panel.is-expanded .map-toolbar strong{display:none}
+ #map-panel.is-expanded .map-caption{display:none}
+ #map-panel.is-expanded .overlay-choice{display:flex;align-items:end}
+ #map-panel.is-expanded .overlay-choice button{margin-top:0}
+ #map-panel.is-expanded .opacity-control{margin-top:7px}
+ #map-panel.is-expanded .detail-warning{padding:5px 8px;margin-top:6px;font-size:11px}
+ #map-panel.is-expanded .detail-warning button{margin-top:4px;padding:3px 7px}
+ #map-panel.is-expanded>#map{min-height:120px}
+}
+.registration-warning{font-size:12px;line-height:1.4;color:#87531c;background:#fff3da;border-left:3px solid #b77a31;padding:7px 10px;margin:8px 0 0}#map-panel.is-expanded .registration-warning{font-size:11px;margin-top:5px;padding:4px 8px}</style>
+</head>
+<body>
+<header><div class="wrap">
+ <div class="topline"><span class="eyebrow">Открытый картографический каталог</span><a href="/">501-я в объективе · На главную</a></div>
+ <h1>Север Западной Сибири на картах</h1>
+ <p>Выберите карту из каталога, чтобы наложить её на современную подложку. Регулируйте прозрачность, сравнивайте реки, дороги и поселения.</p>
+ <div class="bounds">63°–78,5° в. д. &nbsp; / &nbsp; 65,3°–67,2° с. ш. &nbsp; · &nbsp; Без ограничения по годам</div>
+</div></header>
+<main class="wrap">
+ <noscript><p class="noscript">Для интерактивной карты нужен JavaScript. Полный каталог можно скачать в <a href="catalog.json">JSON</a> или <a href="catalog.geojson">GeoJSON</a>.</p></noscript>
+ <div class="map-grid">
+  <section class="panel map-shell" id="map-panel" aria-label="Наложение выбранной карты">
+   <div class="map-toolbar"><strong>Сравнение карт</strong><button id="fullscreen-map" type="button" aria-controls="map-panel" aria-pressed="false" title="Развернуть карту на весь экран">На весь экран</button><button id="fit" type="button">Весь полигон</button><button id="clear-point" type="button" disabled>Убрать точку</button><label class="check"><input id="overlay-toggle" type="checkbox" checked disabled>Наложение</label><label class="check"><input id="footprints" type="checkbox">Рамки листов</label></div>
+   <div class="overlay-controls">
+    <div class="overlay-choice"><label class="field">Выбранная карта<select id="overlay-map"><option value="">Выберите карту из каталога</option></select></label><button type="button" id="fit-overlay" disabled>К выбранной карте</button></div>
+    <div class="opacity-control"><label for="overlay-opacity">Прозрачность</label><input id="overlay-opacity" aria-label="Прозрачность выбранной карты" type="range" min="0" max="100" value="35" step="1" disabled><output id="opacity-value" for="overlay-opacity">35%</output></div>
+    <div class="opacity-help"><span>0% — историческая карта</span><span>100% — современная подложка</span></div>
+    <p id="overlay-status" class="overlay-status" role="status">Выберите карту для наложения.</p>
+    <p id="overlay-source-note" class="overlay-source-note"></p>
+    <p id="registration-warning" class="registration-warning" role="note" hidden></p>
+    <div id="detail-warning" class="detail-warning" hidden><p id="detail-warning-text"></p><button id="more-detailed" type="button" hidden>Открыть более подробный лист</button></div>
+   </div>
+   <div id="lake-check-controls" class="lake-check" hidden><label class="check"><input id="lake-outline" type="checkbox">Контур озера · OpenStreetMap</label><a href="https://www.openstreetmap.org/relation/4161086" target="_blank" rel="noopener">Источник контура ↗</a><a href="lake-scale-comparison.png" target="_blank" rel="noopener">Сравнение трёх масштабов ↗</a></div>
+   <div id="map" role="region" aria-label="Современная подложка с выбранной исторической картой"></div>
+   <div class="map-caption">
+    <div class="legend"><span style="--c:#2869a7">1:100 000</span><span style="--c:#198779">1:200 000</span><span style="--c:#7d619d">1:500 000</span><span style="--c:#657780">1:1 000 000</span><span style="--c:#b47a35">Другие карты</span></div>
+    <div id="point-status" class="point-status" role="status">Красная граница — ваш полигон. Нажмите внутри него, чтобы отобрать карты для этой точки.</div>
+   </div>
+  </section>
+  <aside class="panel detail" id="detail" aria-label="Выбранная карта"></aside>
+ </div>
+ <section class="panel results" aria-label="Найденные карты">
+  <div class="result-head"><div><h2 id="result-count" aria-live="polite">Каталог</h2><p id="result-note"></p></div><label class="field">Сортировка<select id="sort"><option value="oldest">Сначала ранние</option><option value="newest">Сначала поздние</option><option value="scale">По масштабу</option><option value="sheet">По названию / листу</option></select></label></div>
+  <div class="table-scroll"><table><thead><tr><th>Карта / лист</th><th>Издание</th><th>Съёмка / местность</th><th>Масштаб</th><th>Источник и оригинал</th></tr></thead><tbody id="rows"></tbody></table><div class="empty" id="empty" hidden>Для выбранной точки карты не найдены. Нажмите «Убрать точку», чтобы вернуться ко всему каталогу.</div></div>
+ </section>
+ <details class="panel audit" id="audit"><summary>Что проверено и где остаются пробелы</summary><div id="audit-body"></div></details>
+ <footer class="exports"><div><a href="catalog.json" download>Полный каталог · JSON</a><a href="catalog.geojson" download>Рамки · GeoJSON</a><a href="polygon.geojson" download>Ваш полигон</a></div><span>Проверено 30 ноября 2026 · открытые цифровые источники</span></footer>
+</main>
+<script>__LEAFLET_JS__</script>
+<script>__OVERLAY_JS__</script>
+<script>__FULLSCREEN_JS__</script>
+<script type="application/json" id="catalog-data">__DATA__</script>
+<script>
+(() => {
+ 'use strict';
+ const data=JSON.parse(document.getElementById('catalog-data').textContent), entries=data.entries;
+ const $=id=>document.getElementById(id), esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const safeURL=u=>{try{const p=new URL(u,location.href);return /^https?:$/.test(p.protocol)?p.href:'#';}catch{return '#';}};
+ const link=(u,t,c='')=>`<a class="${esc(c)}" href="${esc(safeURL(u))}" target="_blank" rel="noopener noreferrer">${esc(t)} ↗</a>`;
+ const scaleLabel=r=>r.scale?'1:'+Number(r.scale).toLocaleString('ru-RU'):'Не указан';
+ const rangeLabel=a=>{a=[...new Set((a||[]).filter(Number.isFinite))].sort((a,b)=>a-b);return a.length? a[0]+(a.length>1&&a.at(-1)!==a[0]?'–'+a.at(-1):''):'Не установлена';};
+ const edition=r=>rangeLabel(r.edition_years?.length?r.edition_years:r.edition_year?[r.edition_year]:[]);
+ const colors={100000:'#2869a7',200000:'#198779',500000:'#7d619d',1000000:'#657780'};
+ const color=r=>r.source==='Власенко'?colors[r.scale]||'#657780':'#b47a35';
+ const studyBounds=L.latLngBounds([[65.3,63],[67.2,78.5]]);
+ const map=L.map('map',{zoomSnap:.25,scrollWheelZoom:true,preferCanvas:true}).fitBounds(studyBounds,{padding:[22,22]});
+ const osm=L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'});
+ const topo=L.tileLayer('https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}',{maxZoom:19,attribution:'Esri и поставщики данных'}).addTo(map);
+ const satellite=L.tileLayer('https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:19,attribution:'Esri, Vantor, Earthstar Geographics'});
+ L.control.layers({'Географическая карта':topo,'OpenStreetMap':osm,'Спутник':satellite},null,{collapsed:true}).addTo(map);
+ L.control.scale({imperial:false,position:'bottomleft'}).addTo(map);
+ const study=L.geoJSON(data.polygon,{style:{color:'#aa4238',weight:2.5,fillOpacity:0,interactive:false}}).addTo(map);
+ const footprints=L.featureGroup().addTo(map), selection=L.featureGroup().addTo(map), pointLayer=L.featureGroup().addTo(map);
+ const cities=[{name:'Салехард',lat:66.53,lon:66.6},{name:'Надым',lat:65.53,lon:72.52},{name:'Новый Уренгой',lat:66.08,lon:76.68}];
+ cities.forEach(c=>L.circleMarker([c.lat,c.lon],{radius:3.5,color:'#194e3d',weight:1,fillColor:'#fff',fillOpacity:1,interactive:false}).bindTooltip(c.name,{permanent:true,direction:'top',className:'city',offset:[0,-4]}).addTo(map));
+ let point=null,selectedId=null,visible=[];
+ const lakeOutline=data.lake_check?L.geoJSON(data.lake_check,{style:{color:'#d84329',weight:1.7,fillOpacity:0,interactive:false}}):null;
+ const rasterPane=map.createPane('historicalRaster');rasterPane.style.zIndex=350;
+ let activeLayer=null,overlayVersion=0,overlayState={id:null,status:'idle'},detailedCandidateId=null;
+ function updateLakeReference(){
+  const available=lakeOutline&&map.getZoom()>=10.5&&map.getBounds().intersects(lakeOutline.getBounds());
+  $('lake-check-controls').hidden=!available;
+  if(available&&$('lake-outline').checked){if(!map.hasLayer(lakeOutline))lakeOutline.addTo(map);lakeOutline.bringToFront();}
+  else if(lakeOutline&&map.hasLayer(lakeOutline))map.removeLayer(lakeOutline);
+ }
+ function updateDetailWarning(){
+  const r=entries.find(r=>r.id===selectedId),o=r?.overlay;
+  let nativeMetresPerPixel=null;
+  if(o?.type==='image'&&o.size)nativeMetresPerPixel=(o.bounds[1][1]-o.bounds[0][1])*Math.PI*6378137/180/o.size[0];
+  if(o?.source_metres_per_pixel)nativeMetresPerPixel=o.source_metres_per_pixel/Math.cos(map.getCenter().lat*Math.PI/180);
+  if(o?.type==='source-grid')nativeMetresPerPixel=o.step[0]/200;
+  const screenMetresPerPixel=40075016.6856/(256*Math.pow(2,map.getZoom()));
+  const overscale=nativeMetresPerPixel/screenMetresPerPixel;
+  const show=!!o&&Number.isFinite(overscale)&&overscale>=4;
+  $('detail-warning').hidden=!show;detailedCandidateId=null;
+  if(!show)return;
+  $('detail-warning-text').textContent=`Лист ${scaleLabel(r)} слишком груб для сравнения береговых линий на этом увеличении. Проверка координатной сетки не гарантирует точность отдельных контуров.`;
+  const candidates=visible.filter(a=>a.overlay&&a.scale&&r.scale&&a.scale<r.scale&&covers(a,map.getCenter())).sort((a,b)=>a.scale-b.scale||Number(b.source==='Власенко')-Number(a.source==='Власенко'));
+  const best=candidates[0];$('more-detailed').hidden=!best;
+  if(best){detailedCandidateId=best.id;$('more-detailed').textContent='Открыть '+scaleLabel(best)+(best.terrain_years?.length?' · местность '+rangeLabel(best.terrain_years):'');}
+ }
+ function setOverlayStatus(state,text){overlayState.status=state;$('overlay-status').dataset.state=state;$('overlay-status').textContent=text;}
+ function updateOpacity(){
+  const value=Number($('overlay-opacity').value);$('opacity-value').textContent=value+'%';
+  rasterPane.style.opacity=String(1-value/100);rasterPane.style.display=$('overlay-toggle').checked?'':'none';
+ }
+ function removeOverlay(){
+  overlayVersion++;if(activeLayer){map.removeLayer(activeLayer);activeLayer=null;}
+  overlayState={id:null,status:'idle'};
+  $('detail-warning').hidden=true;detailedCandidateId=null;
+ }
+ function fitActiveMap(){
+  const r=entries.find(r=>r.id===selectedId),o=r?.overlay;
+  if(!o)return map.fitBounds(studyBounds,{padding:[22,22],animate:false});
+  const b=L.latLngBounds(o.bounds),s=b.getSouthWest(),n=b.getNorthEast();
+  const intersection=L.latLngBounds([[Math.max(s.lat,65.3),Math.max(s.lng,63)],[Math.min(n.lat,67.2),Math.min(n.lng,78.5)]]);
+  const target=b.intersects(studyBounds)?intersection:b;
+  map.fitBounds(target,{padding:[24,24],maxZoom:12,animate:false});
+ }
+ function showOverlay(r){
+  $('overlay-map').value=r.id;
+  const o=r.overlay;
+  for(const id of ['overlay-opacity','overlay-toggle','fit-overlay'])$(id).disabled=!o;
+  $('overlay-source-note').textContent=o?.method||'';
+  const registrationWarning=$('registration-warning');registrationWarning.hidden=!['schematic','approximate'].includes(o?.quality_tier);
+  registrationWarning.textContent=o?.quality_tier==='schematic'?'Схематическое сопоставление по двум городам. У оригинала нет общей сетки и масштаба; точность не установлена.':o?.quality_tier==='approximate'?`Приближённая привязка старого оригинала. Контроль по сетке: до ${(o.grid_validation.held_out_max_m/1000).toFixed(1)} км. Географические ошибки самой карты сохраняются.`:'';
+  if(!o){removeOverlay();setOverlayStatus('unavailable',r.overlay_unavailable_reason||'Для этой записи доступен оригинал; готового наложения пока нет.');return;}
+  if(activeLayer&&overlayState.id===r.id&&overlayState.status!=='error'){fitActiveMap();updateOpacity();updateDetailWarning();return;}
+  removeOverlay();overlayState.id=r.id;const version=overlayVersion;
+  setOverlayStatus('loading','Загружаю выбранную карту…');updateOpacity();
+  if(o.type==='image'){
+   activeLayer=L.imageOverlay(o.image,o.bounds,{pane:'historicalRaster',interactive:false,attribution:esc(r.source)});
+   activeLayer.on('load',()=>{if(version===overlayVersion)setOverlayStatus('loaded','Карта наложена. Двигайте ползунок, чтобы сравнить с современной подложкой.');});
+   activeLayer.on('error',()=>{if(version===overlayVersion)setOverlayStatus('error','Не удалось загрузить скан. Попробуйте выбрать карту повторно или открыть оригинал.');});
+  }else if(o.type==='source-grid'){
+   activeLayer=new CatalogSourceGrid(o,{pane:'historicalRaster',bounds:o.bounds,tileSize:256,keepBuffer:0,noWrap:true,updateWhenIdle:true,attribution:'<a href="https://etomesto.com/" target="_blank" rel="noopener">Это Место</a>'});
+   activeLayer.on('loading',()=>{if(version===overlayVersion)setOverlayStatus('loading','Загружаю фрагменты исторической карты…');});
+   activeLayer.on('sourceerror',()=>{if(version===overlayVersion)setOverlayStatus('error','Часть фрагментов источника недоступна; остальные продолжают загружаться. Оригинал доступен в карточке.');});
+   const layer=activeLayer;
+   activeLayer.on('load',()=>{if(version===overlayVersion)setOverlayStatus(layer.failedSources?'error':'loaded',layer.failedSources?'Часть фрагментов источника недоступна. Можно открыть оригинал по ссылке.':'Карта наложена. Двигайте ползунок, чтобы сравнить с современной подложкой.');});
+  }
+  if(activeLayer){fitActiveMap();activeLayer.addTo(map);updateDetailWarning();}
+ }
+ function years(r,basis){
+  const ed=r.edition_years?.length?r.edition_years:r.edition_year?[r.edition_year]:[];
+  if(basis==='edition')return ed;
+  if(basis==='terrain')return r.terrain_years||[];
+  const ref=[r.creation_year,r.catalog_year].filter(Number.isFinite);
+  if(basis==='reference')return ref;
+  return [...ed,...(r.terrain_years||[]),...ref,...(r.reference_years||[])].filter(Number.isFinite);
+ }
+ function inside(r,p){const b=r.nominal_bounds;return b&&p.lng>=b[0]&&p.lng<=b[2]&&p.lat>=b[1]&&p.lat<=b[3];}
+ function pointInRing(p,ring){let yes=false;for(let i=0,j=ring.length-1;i<ring.length;j=i++){const a=ring[i],b=ring[j];if((a[1]>p.lat)!==(b[1]>p.lat)&&p.lng<(b[0]-a[0])*(p.lat-a[1])/(b[1]-a[1])+a[0])yes=!yes;}return yes;}
+ function covers(r,p){return r.geometry?.type==='Polygon'?pointInRing(p,r.geometry.coordinates[0]):false;}
+ // Clip map frames to the requested rectangle, including densified SK-42 frames.
+ function clipped(r){
+  if(!r.geometry||r.geometry.type!=='Polygon')return null;
+  let ring=r.geometry.coordinates[0].slice(0,-1);
+  for(const [axis,v,side] of [[0,63,1],[0,78.5,-1],[1,65.3,1],[1,67.2,-1]]){
+   const out=[];if(!ring.length)return null;
+   for(let i=0;i<ring.length;i++){
+    const a=ring[(i+ring.length-1)%ring.length],b=ring[i],ia=side*(a[axis]-v)>=0,ib=side*(b[axis]-v)>=0;
+    if(ia!==ib){const t=(v-a[axis])/(b[axis]-a[axis]);out.push([a[0]+t*(b[0]-a[0]),a[1]+t*(b[1]-a[1])]);}
+    if(ib)out.push(b);
+   }ring=out;
+  }
+  return ring.length>=3?{type:'Polygon',coordinates:[[...ring,ring[0]]]}:null;
+ }
+ function drawFrames(){
+  footprints.clearLayers();if(!$('footprints').checked)return;
+  visible.filter(r=>!r.live).slice().sort((a,b)=>(b.scale||1e8)-(a.scale||1e8)).forEach(r=>{
+   const g=clipped(r);if(!g)return;
+   L.geoJSON(g,{style:{color:color(r),weight:r.source==='Власенко'?1:.8,opacity:.55,fillOpacity:0,dashArray:r.source==='Власенко'?null:'4 4',interactive:false}}).addTo(footprints);
+  });
+  study.bringToFront();selection.eachLayer(l=>l.bringToFront?.());
+ }
+ function drawSelection(r){
+  selection.clearLayers();if(!r)return;const g=clipped(r);if(!g)return;
+  L.geoJSON(g,{style:{color:'#dc7f16',weight:2,fillOpacity:0,interactive:false}}).addTo(selection);
+ }
+ function emptyDetail(){
+  selectedId=null;selection.clearLayers();removeOverlay();$('overlay-map').value='';
+  for(const id of ['overlay-opacity','overlay-toggle','fit-overlay'])$(id).disabled=true;
+  $('overlay-source-note').textContent='';setOverlayStatus('idle','Выберите карту из списка или переключателя над картой.');
+  $('registration-warning').hidden=true;
+  $('detail').innerHTML=`<div class="eyebrow" style="color:#799184">Как пользоваться каталогом</div><h2 style="margin-top:10px">Выберите карту для сравнения</h2><p>Название в списке или переключатель над картой включает наложение. Ползунок меняет прозрачность: 0% — историческая карта, 100% — современная подложка.</p><p class="meta">Щелчок по карте отбирает листы для выбранной точки. Записи без координатной привязки доступны по ссылке на оригинал.</p><div class="feature-buttons"><button data-feature="etomesto-komi_vorkuta-topo-1938">1938–1939 · Окрестности Воркуты<small>Историческая топографическая карта</small></button><button data-feature="vlasenko-500k-q-43-3_4">1954 · Первый обсуждавшийся лист<small>Надым, Пур и будущий Новый Уренгой</small></button><button data-feature="vlasenko-200k-q-43-19_20">Местность 1976 · Надым<small>Q-43-XIX,XX, издание 1991 года</small></button></div>`;
+  $('detail').querySelectorAll('[data-feature]').forEach(b=>b.onclick=()=>{const r=entries.find(r=>r.id===b.dataset.feature);if(r){clearFilters();select(r.id);}});
+ }
+ function select(id,scroll=false){
+  const r=entries.find(r=>r.id===id);if(!r)return;selectedId=id;drawSelection(r);
+  showOverlay(r);
+  document.querySelectorAll('#rows tr').forEach(tr=>tr.classList.toggle('selected',tr.dataset.id===id));
+  const extras=(r.alternate_sources||[]).map((a,i)=>`<li>${link(a.page||a.url,a.source||'Другая копия / версия '+(i+1))}${a.url&&a.page&&a.url!==a.page?' · '+link(a.url,'скан'):''}${a.note?`<div class="meta">${esc(a.note)}</div>`:''}</li>`).join('');
+  $('detail').innerHTML=`<span class="pill">${esc(r.category)}</span>${r.candidate?'<span class="pill warn">Охват требует проверки</span>':''}<h2>${esc(r.title)}</h2><p class="meta">${esc(r.source)} · ${esc(r.access)}</p><div class="cta">${link(r.url,r.source==='Власенко'?'Открыть скан':'Открыть карту / карточку','button primary')}${r.source_index&&r.source_index!==r.url?link(r.source_index,'Каталог источника','button'):''}</div><dl><dt>Издание</dt><dd>${esc(edition(r))}</dd><dt>Съёмка / местность</dt><dd>${esc(rangeLabel(r.terrain_years))}</dd><dt>Датировка записи</dt><dd>${esc(r.date_label||'Не установлена')}</dd><dt>Масштаб</dt><dd>${esc(scaleLabel(r))}</dd><dt>Охват</dt><dd>${esc(r.coverage_status)}</dd></dl><p>${esc(r.notes)}</p>${r.footprint_note?`<p class="meta">${esc(r.footprint_note)}</p>`:''}${r.header?`<details><summary>Поля скана с выходными данными</summary><a href="${esc(r.header)}" target="_blank" rel="noopener"><img loading="lazy" src="${esc(r.header)}" alt="Поля исходного листа ${esc(r.sheet)}"></a><p class="meta">Если дата на обрезанном поле не читается, в каталоге она оставлена неизвестной.</p></details>`:''}${extras?`<hr><strong style="font-size:13px">Другие копии и версии</strong><ul>${extras}</ul>`:''}`;
+  if(scroll)$('map-panel').scrollIntoView({behavior:'smooth',block:'start'});
+ }
+ function render(){
+  const basis='any';
+  visible=entries.filter(r=>!r.candidate&&!r.live&&(!point||covers(r,point)));
+  const order=$('sort').value;
+  visible.sort((a,b)=>{
+   if(order==='sheet')return (a.sheet||a.title).localeCompare(b.sheet||b.title,'ru',{numeric:true});
+   if(order==='scale')return (a.scale||Infinity)-(b.scale||Infinity)||(a.sheet||a.title).localeCompare(b.sheet||b.title,'ru',{numeric:true});
+   const aa=years(a,basis),bb=years(b,basis),av=aa.length?Math.min(...aa):null,bv=bb.length?Math.min(...bb):null;
+   return av===null&&bv!==null?1:bv===null&&av!==null?-1:av!==bv?(order==='newest'?bv-av:av-bv):(a.sheet||a.title).localeCompare(b.sheet||b.title,'ru',{numeric:true});
+  });
+  $('result-count').textContent='В списке: '+visible.length;
+  const noYear=visible.filter(r=>!years(r,basis).length&&!r.live).length;
+  $('result-note').textContent=`С наложением: ${visible.filter(r=>r.overlay).length}. Без установленной даты: ${noYear}.`;
+  const choice=$('overlay-map');choice.replaceChildren(new Option('Выберите карту из каталога',''));
+  visible.forEach(r=>choice.add(new Option((r.overlay?'':r.georeference_status==='needs-review'?'Проверка привязки · ':'Без привязки · ')+(r.date_label||'Без даты')+' · '+r.title,r.id)));
+  choice.value=selectedId||'';
+  $('rows').innerHTML=visible.map(r=>`<tr data-id="${esc(r.id)}" class="${selectedId===r.id?'selected':''}"><td><button type="button" class="title-button" data-select="${esc(r.id)}">${esc(r.title)}</button><div class="row-sub">${esc(r.date_label||'Год не установлен')} · ${esc(r.coverage_status)}</div><span class="${r.overlay?'overlay-badge':'row-sub'}">${r.overlay?'Есть наложение':r.georeference_status==='needs-review'?'Привязка требует проверки':'Без готовой привязки'}</span>${r.candidate?'<span class="row-label">Требует проверки</span>':''}${r.alternate_sources?.length?'<div class="row-sub">Других ссылок: '+r.alternate_sources.length+'</div>':''}</td><td data-label="Издание">${esc(edition(r))}</td><td data-label="Съёмка / местность">${esc(rangeLabel(r.terrain_years))}</td><td data-label="Масштаб">${esc(scaleLabel(r))}</td><td data-label="Источник">${link(r.url,r.source,'source-link')}</td></tr>`).join('');
+  $('rows').querySelectorAll('[data-select]').forEach(b=>b.onclick=()=>select(b.dataset.select,true));
+  $('empty').hidden=visible.length>0;
+  if(selectedId&&!visible.some(r=>r.id===selectedId))emptyDetail();
+  drawFrames();
+  $('clear-point').disabled=!point;
+  $('point-status').textContent=point?`Точка: ${point.lat.toFixed(5)}° с. ш., ${point.lng.toFixed(5)}° в. д. Отбор по рамкам; рамки просмотрщиков приблизительны. Карты без координатного охвата скрыты.`:'Красная граница — ваш полигон. Нажмите внутри него, чтобы отобрать карты для этой точки.';
+  updateDetailWarning();
+ }
+ function clearPoint(){point=null;pointLayer.clearLayers();render();}
+ function setPoint(p){if(!studyBounds.contains(p))return false;point=L.latLng(p.lat,p.lng);pointLayer.clearLayers();L.circleMarker(point,{radius:7,color:'#b8372d',weight:2,fillColor:'#fff',fillOpacity:1,interactive:false}).addTo(pointLayer);render();return true;}
+ function clearFilters(){
+  $('sort').value='oldest';point=null;pointLayer.clearLayers();render();
+ }
+ $('overlay-opacity').addEventListener('input',updateOpacity);$('overlay-toggle').onchange=updateOpacity;
+ $('overlay-map').onchange=()=>{if($('overlay-map').value)select($('overlay-map').value);else emptyDetail();};
+ $('fit-overlay').onclick=fitActiveMap;
+ $('lake-outline').onchange=updateLakeReference;
+ $('more-detailed').onclick=()=>{if(!detailedCandidateId)return;const id=detailedCandidateId,center=map.getCenter(),zoom=map.getZoom();select(id);map.setView(center,zoom,{animate:false});};
+ map.on('zoomend moveend',()=>{updateDetailWarning();updateLakeReference();});
+ $('sort').onchange=render;$('footprints').onchange=drawFrames;
+ $('fit').onclick=()=>map.fitBounds(studyBounds,{padding:[22,22]});$('clear-point').onclick=clearPoint;
+ map.on('click',e=>{if(!setPoint(e.latlng))$('point-status').textContent='Выберите точку внутри красной границы полигона.';});
+ const audit=data.audit;
+ $('audit-body').innerHTML=`<p>${esc(audit.scope)}</p><p>${esc(audit.limitations[0])}</p><div class="audit-sources">${audit.sources.map(s=>`<div><h3>${link(s.url,s.name)}</h3><p>${esc(s.result)}</p></div>`).join('')}</div><ul>${audit.limitations.slice(1).map(t=>`<li>${esc(t)}</li>`).join('')}</ul><p>Два дополнительных кандидата и современные обновляемые карты по умолчанию скрыты. Кандидаты не включены в основной счётчик.</p>`;
+ emptyDetail();render();
+ const urlParams=new URLSearchParams(location.search),requestedId=urlParams.get('map');
+ select(entries.some(r=>r.id===requestedId)?requestedId:'vlasenko-500k-q-43-3_4');
+ if(urlParams.get('focus')==='nadym')map.setView([65.53,72.52],10,{animate:false});
+ if(urlParams.get('focus')==='lake'){$('lake-outline').checked=true;map.setView([65.52423,72.52784],13.5,{animate:false});}
+ updateDetailWarning();updateLakeReference();
+ window.mapCatalog={map,data,get visible(){return visible;},get point(){return point;},get selectedId(){return selectedId;},get activeOverlay(){return activeLayer;},get overlayState(){return overlayState;},setPoint,clearPoint,select,clipped,years};
+ window.mapCatalog.fullscreen=initCatalogFullscreen(map,$('map-panel'),$('fullscreen-map'));
+})();
+</script>
+</body>
+</html>

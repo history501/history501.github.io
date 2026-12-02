@@ -3,8 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "serve": "vue-cli-service serve",
-    "build": "vue-cli-service build"
+    "serve": "node scripts/build-maps.cjs && node --openssl-legacy-provider node_modules/@vue/cli-service/bin/vue-cli-service.js serve",
+    "build": "node scripts/build-maps.cjs && node --openssl-legacy-provider node_modules/@vue/cli-service/bin/vue-cli-service.js build && node scripts/copy-maps.cjs",
+    "build:pages": "npm run build && node scripts/update-pages.cjs"
   },
   "dependencies": {
     "core-js": "^3.6.5",

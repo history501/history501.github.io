@@ -10,12 +10,30 @@
           <app-project-description style="display: inline;margin: 0 2px;"></app-project-description>
           <app-project-map style="display: inline;margin: 0 2px;"></app-project-map>
           <v-btn
-            to="/l93"
+            href="https://disk.yandex.com/d/fE9UKjilBaJvMQ"
+            target="_blank"
+            rel="noopener noreferrer"
             style="background-color: #6c757d;border: 1px solid #6c757d;"
             dark
             class="mainWrapBtn"
           >
-            Лагерь 93
+            Фильмы
+          </v-btn>
+          <v-btn
+            to="/l93"
+            style="background-color: #ffc107;border: 1px solid #ffc107;color: #000;"
+            light
+            class="mainWrapBtn"
+          >
+            Лагерь
+          </v-btn>
+          <v-btn
+            href="/maps/"
+            style="background-color: #0dcaf0;border: 1px solid #0dcaf0;color: #000;"
+            light
+            class="mainWrapBtn"
+          >
+            Старые карты
           </v-btn>
           <router-view style="display: inline;"/>
           <hr style="margin-top:20px;">

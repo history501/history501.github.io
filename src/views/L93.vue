@@ -162,6 +162,8 @@ export default {
       campPhotoIndex: 0,
       campPhotos: [
         { src: require('@/assets/images/l93/Лагерь №93, 1967 год.jpg'), caption: 'Лагерь №93, 1967 год' },
+        { src: require('@/assets/images/l93/Лагерь №93, 1980-е гг 1.jpg'), caption: 'Лагерь №93, 1980-е гг.' },
+        { src: require('@/assets/images/l93/Лагерь №93, 1980-е гг 2.jpg'), caption: 'Лагерь №93, 1980-е гг.' },
         { src: require('@/assets/images/l93/Лагерь №93, 1994 год.jpg'), caption: 'Лагерь №93, 1994 год' },
         { src: require('@/assets/images/l93/Лагерь №93, 2026 год.jpg'), caption: 'Лагерь №93, 2026 год' },
       ],
