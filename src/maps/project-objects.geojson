@@ -1,0 +1,5906 @@
+{
+  "type": "FeatureCollection",
+  "name": "Объекты 501-й стройки",
+  "source": {
+    "url": "https://yandex.ru/maps/?um=constructor%3A8aeb04549568b1574221b7a7a4f230bb2953eeff78a0564b294d6301d75cbf0d",
+    "id": "constructor:8aeb04549568b1574221b7a7a4f230bb2953eeff78a0564b294d6301d75cbf0d",
+    "updatedAt": "2026-12-02T09:27:12.000Z",
+    "importedAt": "2026-12-04T04:35:15.079Z"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "project-object-1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          66.70151809416383,
+          66.47307821329504
+        ]
+      },
+      "properties": {
+        "name": "Баржа",
+        "title": "Баржа",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3165,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          66.7019257899341,
+          66.4732261259281
+        ]
+      },
+      "properties": {
+        "name": "Мост",
+        "title": "Мост",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3164,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          66.80760482512225,
+          66.43995797246903
+        ]
+      },
+      "properties": {
+        "name": "Мост",
+        "title": "Мост",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3163,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.07483405498017,
+          66.4292058852482
+        ]
+      },
+      "properties": {
+        "name": "ЛП",
+        "title": "ЛП",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3162,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.1331130924563,
+          66.42905126885563
+        ]
+      },
+      "properties": {
+        "name": "Мост",
+        "title": "Мост",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3161,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.14147085574672,
+          66.43234095855017
+        ]
+      },
+      "properties": {
+        "name": "ХЗ здание",
+        "title": "ХЗ здание",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3160,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.14291924861482,
+          66.42948075693704
+        ]
+      },
+      "properties": {
+        "name": "Мост",
+        "title": "Мост",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3159,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.25158090022651,
+          66.4231493547421
+        ]
+      },
+      "properties": {
+        "name": "ХЗ лагерь",
+        "title": "ХЗ лагерь",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3158,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.37967783836093,
+          66.40829604185511
+        ]
+      },
+      "properties": {
+        "name": "Мост",
+        "title": "Мост",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3157,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-10",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.42839748290807,
+          66.3858456847118
+        ]
+      },
+      "properties": {
+        "name": "Руины ИТЛ",
+        "title": "Руины ИТЛ",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3156,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-11",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.42162758735448,
+          66.3844559852931
+        ]
+      },
+      "properties": {
+        "name": "Мост",
+        "title": "Мост",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3155,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-12",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.52492482093669,
+          66.3371364997644
+        ]
+      },
+      "properties": {
+        "name": "Мост",
+        "title": "Мост",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3154,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-13",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.52990300086839,
+          66.32997534031045
+        ]
+      },
+      "properties": {
+        "name": "Урочище Поречье",
+        "title": "Урочище Поречье",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3153,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-14",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.6639919939414,
+          66.3344895668639
+        ]
+      },
+      "properties": {
+        "name": "Мост",
+        "title": "Мост",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3152,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-15",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.68272454170143,
+          66.33210105172958
+        ]
+      },
+      "properties": {
+        "name": "Разъезд Растущий",
+        "title": "Разъезд Растущий",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3151,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-16",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.68871123222266,
+          66.33338587698611
+        ]
+      },
+      "properties": {
+        "name": "ЛП Растущий",
+        "title": "ЛП Растущий",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3150,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-17",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.74971539405738,
+          66.28669326051084
+        ]
+      },
+      "properties": {
+        "name": "озеро Байкал",
+        "title": "озеро Байкал",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3149,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-18",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.74746233848542,
+          66.32032544954944
+        ]
+      },
+      "properties": {
+        "name": "Мост",
+        "title": "Мост",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3148,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-19",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.75823408988934,
+          66.3178104767607
+        ]
+      },
+      "properties": {
+        "name": "Мост",
+        "title": "Мост",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3147,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-20",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.8000658216858,
+          66.30141167624875
+        ]
+      },
+      "properties": {
+        "name": "Мост",
+        "title": "Мост",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3146,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-21",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.82786423591645,
+          66.29188682198037
+        ]
+      },
+      "properties": {
+        "name": "ЛП",
+        "title": "ЛП",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3145,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-22",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.98595899967331,
+          66.26418766311433
+        ]
+      },
+      "properties": {
+        "name": "Мост",
+        "title": "Мост",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3144,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-23",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.0348717632693,
+          66.26007588103187
+        ]
+      },
+      "properties": {
+        "name": "Мост",
+        "title": "Мост",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3143,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-24",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.04570788768964,
+          66.26102281794735
+        ]
+      },
+      "properties": {
+        "name": "ХЗ лагерь",
+        "title": "ХЗ лагерь",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3142,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-25",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.09875125316825,
+          66.27244378551221
+        ]
+      },
+      "properties": {
+        "name": "Здание",
+        "title": "Здание",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3141,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-26",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.11750525860064,
+          66.27244810747523
+        ]
+      },
+      "properties": {
+        "name": "Здания",
+        "title": "Здания",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3140,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-27",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.19528932003307,
+          66.25957861718601
+        ]
+      },
+      "properties": {
+        "name": "ЛП Овражный",
+        "title": "ЛП Овражный",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3139,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-28",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.28661317257242,
+          66.2517637912454
+        ]
+      },
+      "properties": {
+        "name": "ЛП",
+        "title": "ЛП",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3138,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-29",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.4049200478019,
+          66.21761737106783
+        ]
+      },
+      "properties": {
+        "name": "ЛП Кинжальный мыс",
+        "title": "ЛП Кинжальный мыс",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3137,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-30",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.48402375606962,
+          66.20590282814679
+        ]
+      },
+      "properties": {
+        "name": "Здания",
+        "title": "Здания",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3136,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-31",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.48091239361237,
+          66.2044294602234
+        ]
+      },
+      "properties": {
+        "name": "Здания",
+        "title": "Здания",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3135,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-32",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.53700274853216,
+          66.17847541005376
+        ]
+      },
+      "properties": {
+        "name": "Мост",
+        "title": "Мост",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3134,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-33",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.57989663509866,
+          66.1521211880991
+        ]
+      },
+      "properties": {
+        "name": "ЛП (может)",
+        "title": "ЛП (может)",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3133,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-34",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.58325476078542,
+          66.14694867982968
+        ]
+      },
+      "properties": {
+        "name": "Мост",
+        "title": "Мост",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3132,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-35",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.61173982052381,
+          66.10995026697209
+        ]
+      },
+      "properties": {
+        "name": "Здание",
+        "title": "Здание",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3131,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-36",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.614464944883,
+          66.11062447653521
+        ]
+      },
+      "properties": {
+        "name": "ЛП",
+        "title": "ЛП",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3130,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-37",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.65622157482734,
+          66.06638006272472
+        ]
+      },
+      "properties": {
+        "name": "ХЗ",
+        "title": "ХЗ",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3129,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-38",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.81822699932769,
+          66.00449234924268
+        ]
+      },
+      "properties": {
+        "name": "ЛП",
+        "title": "ЛП",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3128,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-39",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.88802880673241,
+          65.95028578641235
+        ]
+      },
+      "properties": {
+        "name": "ЛП",
+        "title": "ЛП",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3127,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-40",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.97041553883484,
+          65.92121333329294
+        ]
+      },
+      "properties": {
+        "name": "Станция, хз",
+        "title": "Станция, хз",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3126,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-41",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.97484654812745,
+          65.92250604808419
+        ]
+      },
+      "properties": {
+        "name": "ЛП",
+        "title": "ЛП",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3125,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-42",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.98518914608884,
+          65.923934531393
+        ]
+      },
+      "properties": {
+        "name": "ЛП",
+        "title": "ЛП",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3124,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-43",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.03971309094436,
+          65.8943670594383
+        ]
+      },
+      "properties": {
+        "name": "ЛП",
+        "title": "ЛП",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3123,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-44",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.12091965107997,
+          65.85243001405588
+        ]
+      },
+      "properties": {
+        "name": "ХЗ",
+        "title": "ХЗ",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3122,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-45",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.15369624524283,
+          65.83570102913494
+        ]
+      },
+      "properties": {
+        "name": "ЛП",
+        "title": "ЛП",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3121,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-46",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.13776392369456,
+          65.81951988511561
+        ]
+      },
+      "properties": {
+        "name": "ЛП",
+        "title": "ЛП",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3120,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-47",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.57228714852845,
+          65.78420396643453
+        ]
+      },
+      "properties": {
+        "name": "Здания",
+        "title": "Здания",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3119,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-48",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.68389923005707,
+          65.77195765367583
+        ]
+      },
+      "properties": {
+        "name": "ЛП",
+        "title": "ЛП",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3118,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-49",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.77538401513817,
+          65.75105186514949
+        ]
+      },
+      "properties": {
+        "name": "ЛП",
+        "title": "ЛП",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3117,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-50",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.78423530488767,
+          65.74630921144467
+        ]
+      },
+      "properties": {
+        "name": "Мост",
+        "title": "Мост",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3116,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-51",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.89856714635746,
+          65.75399628330608
+        ]
+      },
+      "properties": {
+        "name": "ЛП",
+        "title": "ЛП",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3115,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-52",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.00997538000132,
+          65.75620602995379
+        ]
+      },
+      "properties": {
+        "name": "ЛП",
+        "title": "ЛП",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3114,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-53",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.20497197538508,
+          65.76289586188093
+        ]
+      },
+      "properties": {
+        "name": "Разъезд Глухариный",
+        "title": "Разъезд Глухариный",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3113,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-54",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.20226830869804,
+          65.76449199188701
+        ]
+      },
+      "properties": {
+        "name": "ЛП Глухариный",
+        "title": "ЛП Глухариный",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3112,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-55",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.80354446798589,
+          65.8124663095956
+        ]
+      },
+      "properties": {
+        "name": "ЛП",
+        "title": "ЛП",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3111,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-56",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.12042747139301,
+          65.7443508545211
+        ]
+      },
+      "properties": {
+        "name": "ЛП",
+        "title": "ЛП",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3110,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-57",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.12234256862976,
+          65.75028500048863
+        ]
+      },
+      "properties": {
+        "name": "ЛП",
+        "title": "ЛП",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3109,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-58",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.07200286983866,
+          65.74572310958571
+        ]
+      },
+      "properties": {
+        "name": "ЛП",
+        "title": "ЛП",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3108,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-59",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.88656566738572,
+          65.74874093095967
+        ]
+      },
+      "properties": {
+        "name": "ЛП",
+        "title": "ЛП",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3107,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-60",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.323887,
+          65.798913
+        ]
+      },
+      "properties": {
+        "name": "ЛП",
+        "title": "ЛП",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 3106,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-61",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.525156,
+          65.845004
+        ]
+      },
+      "properties": {
+        "name": "ЛП Комариный",
+        "title": "ЛП Комариный",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 3105,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-62",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.71043919839477,
+          65.83201372007015
+        ]
+      },
+      "properties": {
+        "name": "ЛП Идъяха",
+        "title": "ЛП Идъяха",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3104,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-63",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.712821,
+          65.830074
+        ]
+      },
+      "properties": {
+        "name": "Мост, сгорел/упал 28 июня 2026",
+        "title": "Мост, сгорел/упал 28 июня 2026",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 3103,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-64",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.806678,
+          65.831873
+        ]
+      },
+      "properties": {
+        "name": "ЛП Ярудей",
+        "title": "ЛП Ярудей",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 3102,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-65",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.8076510502622,
+          65.82704080485293
+        ]
+      },
+      "properties": {
+        "name": "Локомотивное депо",
+        "title": "Локомотивное депо",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 3101,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-66",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.839110559524,
+          65.83134777396029
+        ]
+      },
+      "properties": {
+        "name": "Станция Ярудей",
+        "title": "Станция Ярудей",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 3100,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-67",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.94923110317974,
+          65.81774520123228
+        ]
+      },
+      "properties": {
+        "name": "ЛП Многоводный",
+        "title": "ЛП Многоводный",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 3099,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-68",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.03915662432775,
+          65.81902658429154
+        ]
+      },
+      "properties": {
+        "name": "ЛП",
+        "title": "ЛП",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 3098,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-69",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.125271,
+          65.817506
+        ]
+      },
+      "properties": {
+        "name": "Мост",
+        "title": "Мост",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 3097,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-70",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.28551323809789,
+          65.8312277951593
+        ]
+      },
+      "properties": {
+        "name": "Мост",
+        "title": "Мост",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 3096,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-71",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.295475,
+          65.828492
+        ]
+      },
+      "properties": {
+        "name": "ЛП «Карась»",
+        "title": "ЛП «Карась»",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 3095,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-72",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.318811,
+          65.828988
+        ]
+      },
+      "properties": {
+        "name": "Мост",
+        "title": "Мост",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 3094,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-73",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.455378,
+          65.831354
+        ]
+      },
+      "properties": {
+        "name": "ЛП у разъезда «Иевлевский»",
+        "title": "ЛП у разъезда «Иевлевский»",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 3093,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-74",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.568446,
+          65.765811
+        ]
+      },
+      "properties": {
+        "name": "ЛП",
+        "title": "ЛП",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 3092,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-75",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.794533,
+          65.678021
+        ]
+      },
+      "properties": {
+        "name": "Мост",
+        "title": "Мост",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 3091,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-76",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.132982,
+          65.58269
+        ]
+      },
+      "properties": {
+        "name": "Мост",
+        "title": "Мост",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 3090,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-77",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.224579,
+          65.554641
+        ]
+      },
+      "properties": {
+        "name": "ЛП у разъезда «Ягодный», не сохранился",
+        "title": "ЛП у разъезда «Ягодный», не сохранился",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 3089,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-78",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.383631,
+          65.568623
+        ]
+      },
+      "properties": {
+        "name": "ЛП у разъезда «Горбатый», не сохранился",
+        "title": "ЛП у разъезда «Горбатый», не сохранился",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 3088,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-79",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.7641623534477,
+          65.70615212123677
+        ]
+      },
+      "properties": {
+        "name": "93-28. Северный семафор \n<br />(<a href=\"https://history501.github.io/#/l93/p93-28\">Подробнее</a>)",
+        "title": "93-28. Северный семафор \n<br />(<a href=\"https://history501.github.io/#/l93/p93-28\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 3087,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-80",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.7651172198571,
+          65.70486835372574
+        ]
+      },
+      "properties": {
+        "name": "93-29. Северный мост \n<br />(<a href=\"https://history501.github.io/#/l93/p93-29\">Подробнее</a>)",
+        "title": "93-29. Северный мост \n<br />(<a href=\"https://history501.github.io/#/l93/p93-29\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 3086,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-81",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.77226513388419,
+          65.69620260899141
+        ]
+      },
+      "properties": {
+        "name": "93-30. Южный семафор \n<br />(<a href=\"https://history501.github.io/#/l93/p93-30\">Подробнее</a>)",
+        "title": "93-30. Южный семафор \n<br />(<a href=\"https://history501.github.io/#/l93/p93-30\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 3085,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-82",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.77224996750573,
+          65.69603264476753
+        ]
+      },
+      "properties": {
+        "name": "93-31. Южный мост \n<br />(<a href=\"https://history501.github.io/#/l93/p93-31\">Подробнее</a>)",
+        "title": "93-31. Южный мост \n<br />(<a href=\"https://history501.github.io/#/l93/p93-31\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 3084,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-83",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.77518413662564,
+          65.69367160015436
+        ]
+      },
+      "properties": {
+        "name": "93-32. Мост \n<br />(<a href=\"https://history501.github.io/#/l93/p93-32\">Подробнее</a>)",
+        "title": "93-32. Мост \n<br />(<a href=\"https://history501.github.io/#/l93/p93-32\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 3083,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-84",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.76708578828797,
+          65.69823939327054
+        ]
+      },
+      "properties": {
+        "name": "93-33. Северная вышка\n<br />(<a href=\"https://history501.github.io/#/l93/p93-33\">Подробнее</a>)",
+        "title": "93-33. Северная вышка\n<br />(<a href=\"https://history501.github.io/#/l93/p93-33\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 3082,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-85",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.76533162359125,
+          65.69657726513854
+        ]
+      },
+      "properties": {
+        "name": "93-34. Южная вышка \n<br />(<a href=\"https://history501.github.io/#/l93/p93-34\">Подробнее</a>)",
+        "title": "93-34. Южная вышка \n<br />(<a href=\"https://history501.github.io/#/l93/p93-34\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 3081,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-86",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.7675578570739,
+          65.69761389711167
+        ]
+      },
+      "properties": {
+        "name": "93-35. Ворота в лагерь\n<br />(<a href=\"https://history501.github.io/#/l93/p93-35\">Подробнее</a>)",
+        "title": "93-35. Ворота в лагерь\n<br />(<a href=\"https://history501.github.io/#/l93/p93-35\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 3080,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-87",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.77021341698477,
+          65.69870272807113
+        ]
+      },
+      "properties": {
+        "name": "93-36. Шкив \n<br />(<a href=\"https://history501.github.io/#/l93/p93-36\">Подробнее</a>)",
+        "title": "93-36. Шкив \n<br />(<a href=\"https://history501.github.io/#/l93/p93-36\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 3079,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-88",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.76622555851566,
+          65.69782055603578
+        ]
+      },
+      "properties": {
+        "name": "93-37. Турник \n<br />(<a href=\"https://history501.github.io/#/l93/p93-37\">Подробнее</a>)",
+        "title": "93-37. Турник \n<br />(<a href=\"https://history501.github.io/#/l93/p93-37\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 3078,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-89",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.76713750958055,
+          65.69817891344464
+        ]
+      },
+      "properties": {
+        "name": "93-38. Опора ЛЭП \n<br />(<a href=\"https://history501.github.io/#/l93/p93-38\">Подробнее</a>)",
+        "title": "93-38. Опора ЛЭП \n<br />(<a href=\"https://history501.github.io/#/l93/p93-38\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 3077,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-90",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.76743791699027,
+          65.69781201594387
+        ]
+      },
+      "properties": {
+        "name": "93-39. Опора ЛЭП \n<br />(<a href=\"https://history501.github.io/#/l93/p93-39\">Подробнее</a>)",
+        "title": "93-39. Опора ЛЭП \n<br />(<a href=\"https://history501.github.io/#/l93/p93-39\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 3076,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-91",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.76812456249807,
+          65.69700968568276
+        ]
+      },
+      "properties": {
+        "name": "93-40. Опора ЛЭП \n<br />(<a href=\"https://history501.github.io/#/l93/p93-40\">Подробнее</a>)",
+        "title": "93-40. Опора ЛЭП \n<br />(<a href=\"https://history501.github.io/#/l93/p93-40\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 3075,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-92",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.76674590706442,
+          65.696773181351
+        ]
+      },
+      "properties": {
+        "name": "93-41. Опора ЛЭП \n<br />(<a href=\"https://history501.github.io/#/l93/p93-41\">Подробнее</a>)",
+        "title": "93-41. Опора ЛЭП \n<br />(<a href=\"https://history501.github.io/#/l93/p93-41\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 3074,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-93",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.76576421856493,
+          65.69662287841317
+        ]
+      },
+      "properties": {
+        "name": "93-42. Опора ЛЭП \n<br />(<a href=\"https://history501.github.io/#/l93/p93-42\">Подробнее</a>)",
+        "title": "93-42. Опора ЛЭП \n<br />(<a href=\"https://history501.github.io/#/l93/p93-42\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 3073,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-94",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.77317784428199,
+          65.6954005294153
+        ]
+      },
+      "properties": {
+        "name": "93-43. Остатки столбов телефонно-телеграфной линии \n<br />(<a href=\"https://history501.github.io/#/l93/p93-43\">Подробнее</a>)",
+        "title": "93-43. Остатки столбов телефонно-телеграфной линии \n<br />(<a href=\"https://history501.github.io/#/l93/p93-43\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 3072,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-95",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.76522241234375,
+          65.69958014878038
+        ]
+      },
+      "properties": {
+        "name": "93-44. Опора ЛЭП \n<br />(<a href=\"https://history501.github.io/#/l93/p93-44\">Подробнее</a>)",
+        "title": "93-44. Опора ЛЭП \n<br />(<a href=\"https://history501.github.io/#/l93/p93-44\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 3071,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-96",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.76462159752413,
+          65.69938344985904
+        ]
+      },
+      "properties": {
+        "name": "93-45. Фрагмент крыши казармы \n<br />(<a href=\"https://history501.github.io/#/l93/p93-45\">Подробнее</a>)",
+        "title": "93-45. Фрагмент крыши казармы \n<br />(<a href=\"https://history501.github.io/#/l93/p93-45\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 3070,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-97",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.77137003540551,
+          65.6972351361414
+        ]
+      },
+      "properties": {
+        "name": "93-46. Объект \n<br />(<a href=\"https://history501.github.io/#/l93/p93-46\">Подробнее</a>)",
+        "title": "93-46. Объект \n<br />(<a href=\"https://history501.github.io/#/l93/p93-46\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 3069,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-98",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.76843569874319,
+          65.70045753957773
+        ]
+      },
+      "properties": {
+        "name": "93-47. Объект \n<br />(<a href=\"https://history501.github.io/#/l93/p93-47\">Подробнее</a>)",
+        "title": "93-47. Объект \n<br />(<a href=\"https://history501.github.io/#/l93/p93-47\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 3068,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-99",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7283,
+          66.09564
+        ]
+      },
+      "properties": {
+        "name": "68",
+        "title": "68",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3067,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-100",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.485292,
+          65.450924
+        ]
+      },
+      "properties": {
+        "name": "67",
+        "title": "67",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3066,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-101",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.480446,
+          65.451716
+        ]
+      },
+      "properties": {
+        "name": "66",
+        "title": "66",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3065,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-102",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.479558,
+          65.451813
+        ]
+      },
+      "properties": {
+        "name": "65",
+        "title": "65",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3064,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-103",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.392039,
+          65.479017
+        ]
+      },
+      "properties": {
+        "name": "64",
+        "title": "64",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3063,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-104",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.221592,
+          65.553157
+        ]
+      },
+      "properties": {
+        "name": "63",
+        "title": "63",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3062,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-105",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.387266,
+          65.481075
+        ]
+      },
+      "properties": {
+        "name": "62",
+        "title": "62",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3061,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-106",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.323161,
+          65.510627
+        ]
+      },
+      "properties": {
+        "name": "61",
+        "title": "61",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3060,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-107",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.322704,
+          65.510855
+        ]
+      },
+      "properties": {
+        "name": "60",
+        "title": "60",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3059,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-108",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.322605,
+          65.510916
+        ]
+      },
+      "properties": {
+        "name": "59",
+        "title": "59",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3058,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-109",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.31622,
+          65.514114
+        ]
+      },
+      "properties": {
+        "name": "58",
+        "title": "58",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3057,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-110",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.31096,
+          65.516774
+        ]
+      },
+      "properties": {
+        "name": "57",
+        "title": "57",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3056,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-111",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.309133,
+          65.518337
+        ]
+      },
+      "properties": {
+        "name": "56",
+        "title": "56",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3055,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-112",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.294927,
+          65.525956
+        ]
+      },
+      "properties": {
+        "name": "55",
+        "title": "55",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3054,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-113",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.290446,
+          65.527408
+        ]
+      },
+      "properties": {
+        "name": "54",
+        "title": "54",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3053,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-114",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.289503,
+          65.527892
+        ]
+      },
+      "properties": {
+        "name": "53",
+        "title": "53",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3052,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-115",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.284705,
+          65.530271
+        ]
+      },
+      "properties": {
+        "name": "52",
+        "title": "52",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3051,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-116",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.283544,
+          65.53092
+        ]
+      },
+      "properties": {
+        "name": "51",
+        "title": "51",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3050,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-117",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.274068,
+          65.535764
+        ]
+      },
+      "properties": {
+        "name": "50",
+        "title": "50",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3049,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-118",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.271643,
+          65.536973
+        ]
+      },
+      "properties": {
+        "name": "49",
+        "title": "49",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3048,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-119",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.238824,
+          65.547615
+        ]
+      },
+      "properties": {
+        "name": "48",
+        "title": "48",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3047,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-120",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.227993,
+          65.5511
+        ]
+      },
+      "properties": {
+        "name": "47",
+        "title": "47",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3046,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-121",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.225944,
+          65.551706
+        ]
+      },
+      "properties": {
+        "name": "46",
+        "title": "46",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3045,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-122",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.224284,
+          65.552209
+        ]
+      },
+      "properties": {
+        "name": "45",
+        "title": "45",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3044,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-123",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.223151,
+          65.55259
+        ]
+      },
+      "properties": {
+        "name": "44",
+        "title": "44",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3043,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-124",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22287279629485,
+          65.55273443735403
+        ]
+      },
+      "properties": {
+        "name": "43",
+        "title": "43",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3042,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-125",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.222165,
+          65.552899
+        ]
+      },
+      "properties": {
+        "name": "42",
+        "title": "42",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3041,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-126",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.221246,
+          65.553204
+        ]
+      },
+      "properties": {
+        "name": "41",
+        "title": "41",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3040,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-127",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.220593,
+          65.553468
+        ]
+      },
+      "properties": {
+        "name": "40",
+        "title": "40",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3039,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-128",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.220153,
+          65.553629
+        ]
+      },
+      "properties": {
+        "name": "39",
+        "title": "39",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3038,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-129",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.218982,
+          65.554023
+        ]
+      },
+      "properties": {
+        "name": "38",
+        "title": "38",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3037,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-130",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.218769,
+          65.554117
+        ]
+      },
+      "properties": {
+        "name": "37",
+        "title": "37",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3036,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-131",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.217997,
+          65.554395
+        ]
+      },
+      "properties": {
+        "name": "36",
+        "title": "36",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3035,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-132",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.217772,
+          65.554561
+        ]
+      },
+      "properties": {
+        "name": "35",
+        "title": "35",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3034,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-133",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.217156,
+          65.554818
+        ]
+      },
+      "properties": {
+        "name": "34",
+        "title": "34",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3033,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-134",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.216333,
+          65.555144
+        ]
+      },
+      "properties": {
+        "name": "33",
+        "title": "33",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3032,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-135",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.215574,
+          65.555519
+        ]
+      },
+      "properties": {
+        "name": "32",
+        "title": "32",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3031,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-136",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1666003587186,
+          65.57612350366325
+        ]
+      },
+      "properties": {
+        "name": "31",
+        "title": "31",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3030,
+        "stroke": {
+          "color": "#b3b3b3",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#b3b3b3",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-137",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.132944,
+          65.58179
+        ]
+      },
+      "properties": {
+        "name": "30",
+        "title": "30",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3029,
+        "stroke": {
+          "color": "#82cdff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#82cdff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-138",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.092149,
+          65.581617
+        ]
+      },
+      "properties": {
+        "name": "29",
+        "title": "29",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3028,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-139",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.033372,
+          65.58188
+        ]
+      },
+      "properties": {
+        "name": "28",
+        "title": "28",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3027,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-140",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.032576,
+          65.581869
+        ]
+      },
+      "properties": {
+        "name": "27",
+        "title": "27",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3026,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-141",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.026738,
+          65.581906
+        ]
+      },
+      "properties": {
+        "name": "26",
+        "title": "26",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3025,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-142",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.020158,
+          65.581955
+        ]
+      },
+      "properties": {
+        "name": "25",
+        "title": "25",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3024,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-143",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.019223,
+          65.582025
+        ]
+      },
+      "properties": {
+        "name": "24",
+        "title": "24",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3023,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-144",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.01221,
+          65.58207
+        ]
+      },
+      "properties": {
+        "name": "23",
+        "title": "23",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3022,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-145",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.011395,
+          65.582058
+        ]
+      },
+      "properties": {
+        "name": "22",
+        "title": "22",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3021,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-146",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.010303,
+          65.582062
+        ]
+      },
+      "properties": {
+        "name": "21",
+        "title": "21",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3020,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-147",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.008626,
+          65.582088
+        ]
+      },
+      "properties": {
+        "name": "20",
+        "title": "20",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3019,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-148",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.006936,
+          65.582107
+        ]
+      },
+      "properties": {
+        "name": "19",
+        "title": "19",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3018,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-149",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.006159,
+          65.582121
+        ]
+      },
+      "properties": {
+        "name": "18",
+        "title": "18",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3017,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-150",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.005337,
+          65.58212
+        ]
+      },
+      "properties": {
+        "name": "17",
+        "title": "17",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3016,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-151",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.004272,
+          65.582122
+        ]
+      },
+      "properties": {
+        "name": "16",
+        "title": "16",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3015,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-152",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.989435,
+          65.582128
+        ]
+      },
+      "properties": {
+        "name": "15",
+        "title": "15",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3014,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-153",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.985322,
+          65.582248
+        ]
+      },
+      "properties": {
+        "name": "14",
+        "title": "14",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3013,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-154",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.983231,
+          65.582218
+        ]
+      },
+      "properties": {
+        "name": "13",
+        "title": "13",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3012,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-155",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.954139,
+          65.582383
+        ]
+      },
+      "properties": {
+        "name": "12",
+        "title": "12",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3011,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-156",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.93819,
+          65.582631
+        ]
+      },
+      "properties": {
+        "name": "11",
+        "title": "11",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3010,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-157",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.933244,
+          65.582445
+        ]
+      },
+      "properties": {
+        "name": "10",
+        "title": "10",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3009,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-158",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.932363,
+          65.582461
+        ]
+      },
+      "properties": {
+        "name": "9",
+        "title": "9",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3008,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-159",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.931468,
+          65.582467
+        ]
+      },
+      "properties": {
+        "name": "8",
+        "title": "8",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3007,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-160",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.930538,
+          65.582482
+        ]
+      },
+      "properties": {
+        "name": "7",
+        "title": "7",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3006,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-161",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.929826,
+          65.582457
+        ]
+      },
+      "properties": {
+        "name": "6",
+        "title": "6",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3005,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-162",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.926587,
+          65.582502
+        ]
+      },
+      "properties": {
+        "name": "5",
+        "title": "5",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3004,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-163",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.923705,
+          65.58249
+        ]
+      },
+      "properties": {
+        "name": "4",
+        "title": "4",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3003,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-164",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.92013282208988,
+          65.58265160806918
+        ]
+      },
+      "properties": {
+        "name": "3",
+        "title": "3",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3002,
+        "stroke": {
+          "color": "#1e98ff",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#1e98ff",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-165",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.90080187367896,
+          65.5837165798965
+        ]
+      },
+      "properties": {
+        "name": "2",
+        "title": "2",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3001,
+        "stroke": {
+          "color": "#ed4543",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#ed4543",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-166",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.98122323809773,
+          65.60911747481863
+        ]
+      },
+      "properties": {
+        "name": "1",
+        "title": "1",
+        "titleIsHtml": false,
+        "description": "",
+        "zIndex": 3000,
+        "stroke": {
+          "color": "#0e4779",
+          "opacity": 1,
+          "width": 3
+        },
+        "fill": {
+          "color": "#0e4779",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-167",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            71.76557109951511,
+            65.69936576890811
+          ],
+          [
+            71.76413879990115,
+            65.69914475708234
+          ]
+        ]
+      },
+      "properties": {
+        "name": "93-48. Фрагмент ограждения\n<br />(<a href=\"https://history501.github.io/#/l93/p93-48\">Подробнее</a>)",
+        "title": "93-48. Фрагмент ограждения\n<br />(<a href=\"https://history501.github.io/#/l93/p93-48\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 2004,
+        "stroke": {
+          "color": "#ed4543",
+          "opacity": 0.9019607843137255,
+          "width": 5
+        },
+        "fill": {
+          "color": "#ed4543",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-168",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            71.76396624289771,
+            65.70630914800594
+          ],
+          [
+            71.76448958294746,
+            65.70565939181715
+          ],
+          [
+            71.7657843617606,
+            65.70404680612542
+          ],
+          [
+            71.77240000824108,
+            65.69587071377124
+          ],
+          [
+            71.7726521313155,
+            65.69555495949785
+          ],
+          [
+            71.77291498779894,
+            65.69530296866822
+          ],
+          [
+            71.77318857311845,
+            65.69505097537895
+          ],
+          [
+            71.77334690112728,
+            65.6949013833733
+          ],
+          [
+            71.77351856250424,
+            65.69475770105552
+          ],
+          [
+            71.77374386806149,
+            65.69460075484075
+          ],
+          [
+            71.77408182639736,
+            65.69434875469733
+          ],
+          [
+            71.77435541171685,
+            65.69418296378785
+          ],
+          [
+            71.77467727679864,
+            65.69397296044086
+          ],
+          [
+            71.77543622161727,
+            65.69351795508247
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Железная дорога",
+        "title": "Железная дорога",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 2003,
+        "stroke": {
+          "color": "#ed4543",
+          "opacity": 0.9019607843137255,
+          "width": 5
+        },
+        "fill": {
+          "color": "#ed4543",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-169",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            71.76806960384198,
+            65.69702118865379
+          ],
+          [
+            71.76699672023604,
+            65.69821251799405
+          ],
+          [
+            71.76444862167193,
+            65.6978323595121
+          ],
+          [
+            71.7654088524992,
+            65.6966100678047
+          ],
+          [
+            71.76805887500593,
+            65.69702339895605
+          ]
+        ]
+      },
+      "properties": {
+        "name": "93-0. Периметральное ограждение \n<br />(<a href=\"https://history501.github.io/#/l93/p93-0\">Подробнее</a>)",
+        "title": "93-0. Периметральное ограждение \n<br />(<a href=\"https://history501.github.io/#/l93/p93-0\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 2002,
+        "stroke": {
+          "color": "#ed4543",
+          "opacity": 0.9019607843137255,
+          "width": 5
+        },
+        "fill": {
+          "color": "#ed4543",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-170",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            71.76585744093927,
+            65.7039368814298
+          ],
+          [
+            71.76627050112755,
+            65.70325627949755
+          ],
+          [
+            71.76942866429252,
+            65.69939519013052
+          ]
+        ]
+      },
+      "properties": {
+        "name": "93-1. Железная дорога \n<br />(<a href=\"https://history501.github.io/#/l93/p93-1\">Подробнее</a>)",
+        "title": "93-1. Железная дорога \n<br />(<a href=\"https://history501.github.io/#/l93/p93-1\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 2001,
+        "stroke": {
+          "color": "#ed4543",
+          "opacity": 0.9019607843137255,
+          "width": 5
+        },
+        "fill": {
+          "color": "#ed4543",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-171",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            71.76499902967464,
+            65.69726246414113
+          ],
+          [
+            71.76739156011588,
+            65.6976271592384
+          ]
+        ]
+      },
+      "properties": {
+        "name": "93-2. Хвойная аллея \n<br />(<a href=\"https://history501.github.io/#/l93/p93-2\">Подробнее</a>)",
+        "title": "93-2. Хвойная аллея \n<br />(<a href=\"https://history501.github.io/#/l93/p93-2\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 2000,
+        "stroke": {
+          "color": "#ed4543",
+          "opacity": 0.9019607843137255,
+          "width": 5
+        },
+        "fill": {
+          "color": "#ed4543",
+          "opacity": 0
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-172",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.7689059420188,
+              65.70083987011697
+            ],
+            [
+              71.76904005246956,
+              65.70086196993327
+            ],
+            [
+              71.76909369664989,
+              65.70080230038579
+            ],
+            [
+              71.7689542217811,
+              65.70077799053064
+            ],
+            [
+              71.7689059420188,
+              65.70083987011697
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "93-3. Здание путевых обходчиков \n<br />(<a href=\"https://history501.github.io/#/l93/p93-3\">Подробнее</a>)",
+        "title": "93-3. Здание путевых обходчиков \n<br />(<a href=\"https://history501.github.io/#/l93/p93-3\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 1024,
+        "stroke": {
+          "color": "#ed4543",
+          "opacity": 0.9019607843137255,
+          "width": 5
+        },
+        "fill": {
+          "color": "#ed4543",
+          "opacity": 0.6
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-173",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.77011394744386,
+              65.69878751773714
+            ],
+            [
+              71.77013540511597,
+              65.69874994501139
+            ],
+            [
+              71.77019977813234,
+              65.69875657550227
+            ],
+            [
+              71.77018368487825,
+              65.69879635836885
+            ],
+            [
+              71.77011394744386,
+              65.69878751773714
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "93-4. Пост стрелочника \n<br />(<a href=\"https://history501.github.io/#/l93/p93-4\">Подробнее</a>)",
+        "title": "93-4. Пост стрелочника \n<br />(<a href=\"https://history501.github.io/#/l93/p93-4\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 1023,
+        "stroke": {
+          "color": "#ed4543",
+          "opacity": 0.9019607843137255,
+          "width": 5
+        },
+        "fill": {
+          "color": "#ed4543",
+          "opacity": 0.6
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-174",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.77414259193706,
+              65.695307760463
+            ],
+            [
+              71.77405676124859,
+              65.69535639046192
+            ],
+            [
+              71.77413722751903,
+              65.69538070542345
+            ],
+            [
+              71.77423378704356,
+              65.69533649637101
+            ],
+            [
+              71.77414259193706,
+              65.695307760463
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "93-5. Здание путевых обходчиков \n<br />(<a href=\"https://history501.github.io/#/l93/p93-5\">Подробнее</a>)",
+        "title": "93-5. Здание путевых обходчиков \n<br />(<a href=\"https://history501.github.io/#/l93/p93-5\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 1022,
+        "stroke": {
+          "color": "#ed4543",
+          "opacity": 0.9019607843137255,
+          "width": 5
+        },
+        "fill": {
+          "color": "#ed4543",
+          "opacity": 0.6
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-175",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.76635247903693,
+              65.69951672516864
+            ],
+            [
+              71.76641685205328,
+              65.69952335545538
+            ],
+            [
+              71.76639002996315,
+              65.69956755732359
+            ],
+            [
+              71.76633102136482,
+              65.69956313714019
+            ],
+            [
+              71.76635247903693,
+              65.69951672516864
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "93-6. Сарай \n<br />(<a href=\"https://history501.github.io/#/l93/p93-6\">Подробнее</a>)",
+        "title": "93-6. Сарай \n<br />(<a href=\"https://history501.github.io/#/l93/p93-6\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 1021,
+        "stroke": {
+          "color": "#ed4543",
+          "opacity": 0.9019607843137255,
+          "width": 5
+        },
+        "fill": {
+          "color": "#ed4543",
+          "opacity": 0.6
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-176",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.76681918340557,
+              65.6994515272942
+            ],
+            [
+              71.76681918340557,
+              65.69938964437934
+            ],
+            [
+              71.76698548036444,
+              65.699385224151
+            ],
+            [
+              71.76699620920054,
+              65.69944931719266
+            ],
+            [
+              71.76681918340557,
+              65.6994515272942
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "93-7. Ларек \n<br />(<a href=\"https://history501.github.io/#/l93/p93-7\">Подробнее</a>)",
+        "title": "93-7. Ларек \n<br />(<a href=\"https://history501.github.io/#/l93/p93-7\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 1020,
+        "stroke": {
+          "color": "#ed4543",
+          "opacity": 0.9019607843137255,
+          "width": 5
+        },
+        "fill": {
+          "color": "#ed4543",
+          "opacity": 0.6
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-177",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.76557463842263,
+              65.6995100949523
+            ],
+            [
+              71.76571947770945,
+              65.69952556562274
+            ],
+            [
+              71.76574093538156,
+              65.69948578388004
+            ],
+            [
+              71.76560146051281,
+              65.69947031318576
+            ],
+            [
+              71.76557463842263,
+              65.6995100949523
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "93-8. Уборная \n<br />(<a href=\"https://history501.github.io/#/l93/p93-8\">Подробнее</a>)",
+        "title": "93-8. Уборная \n<br />(<a href=\"https://history501.github.io/#/l93/p93-8\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 1019,
+        "stroke": {
+          "color": "#ed4543",
+          "opacity": 0.9019607843137255,
+          "width": 5
+        },
+        "fill": {
+          "color": "#ed4543",
+          "opacity": 0.6
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-178",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.76472602787945,
+              65.69936325829885
+            ],
+            [
+              71.76524637642837,
+              65.69942514127699
+            ],
+            [
+              71.76520882550213,
+              65.6994936544011
+            ],
+            [
+              71.7646670192811,
+              65.69942514127699
+            ],
+            [
+              71.76472602787945,
+              65.69936325829885
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "93-9. Казарма  \n<br />(<a href=\"https://history501.github.io/#/l93/p93-9\">Подробнее</a>)",
+        "title": "93-9. Казарма  \n<br />(<a href=\"https://history501.github.io/#/l93/p93-9\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 1018,
+        "stroke": {
+          "color": "#ed4543",
+          "opacity": 0.9019607843137255,
+          "width": 5
+        },
+        "fill": {
+          "color": "#ed4543",
+          "opacity": 0.6
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-179",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.76456509533855,
+              65.698833931785
+            ],
+            [
+              71.76464019719097,
+              65.69875878642827
+            ],
+            [
+              71.76482258740397,
+              65.69878751850226
+            ],
+            [
+              71.76474748555155,
+              65.69886266377534
+            ],
+            [
+              71.76456509533855,
+              65.698833931785
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "93-10. Конюшня \n<br />(<a href=\"https://history501.github.io/#/l93/p93-10\">Подробнее</a>)",
+        "title": "93-10. Конюшня \n<br />(<a href=\"https://history501.github.io/#/l93/p93-10\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 1017,
+        "stroke": {
+          "color": "#ed4543",
+          "opacity": 0.9019607843137255,
+          "width": 5
+        },
+        "fill": {
+          "color": "#ed4543",
+          "opacity": 0.6
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-180",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.76602710167836,
+              65.69911481981299
+            ],
+            [
+              71.76626179496724,
+              65.6991496293415
+            ],
+            [
+              71.76608208696312,
+              65.69933196418552
+            ],
+            [
+              71.76586080471945,
+              65.69930157514634
+            ],
+            [
+              71.76602710167836,
+              65.69911481981299
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "93-11. 4-х квартирный дом \n<br />(<a href=\"https://history501.github.io/#/l93/p93-11\">Подробнее</a>)",
+        "title": "93-11. 4-х квартирный дом \n<br />(<a href=\"https://history501.github.io/#/l93/p93-11\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 1016,
+        "stroke": {
+          "color": "#ed4543",
+          "opacity": 0.9019607843137255,
+          "width": 5
+        },
+        "fill": {
+          "color": "#ed4543",
+          "opacity": 0.6
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-181",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.76532838623014,
+              65.69920267239277
+            ],
+            [
+              71.7654839543529,
+              65.6990236518211
+            ],
+            [
+              71.76530692855798,
+              65.69900155043797
+            ],
+            [
+              71.76515136043517,
+              65.69917615090601
+            ],
+            [
+              71.76532838623014,
+              65.69920267239277
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "93-12. 2-х квартирный дом \n<br />(<a href=\"https://history501.github.io/#/l93/p93-12\">Подробнее</a>)",
+        "title": "93-12. 2-х квартирный дом \n<br />(<a href=\"https://history501.github.io/#/l93/p93-12\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 1015,
+        "stroke": {
+          "color": "#ed4543",
+          "opacity": 0.9019607843137255,
+          "width": 5
+        },
+        "fill": {
+          "color": "#ed4543",
+          "opacity": 0.6
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-182",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.76628861705743,
+              65.69891535488529
+            ],
+            [
+              71.76640663425405,
+              65.69893745634946
+            ],
+            [
+              71.76651928703276,
+              65.69879821679488
+            ],
+            [
+              71.766385176582,
+              65.69878053554415
+            ],
+            [
+              71.76628861705743,
+              65.69891535488529
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "93-13. Склад \n<br />(<a href=\"https://history501.github.io/#/l93/p93-13\">Подробнее</a>)",
+        "title": "93-13. Склад \n<br />(<a href=\"https://history501.github.io/#/l93/p93-13\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 1014,
+        "stroke": {
+          "color": "#ed4543",
+          "opacity": 0.9019607843137255,
+          "width": 5
+        },
+        "fill": {
+          "color": "#ed4543",
+          "opacity": 0.6
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-183",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.76549468318906,
+              65.69881479295556
+            ],
+            [
+              71.76563415805785,
+              65.69883689449864
+            ],
+            [
+              71.76573608200034,
+              65.69874627802952
+            ],
+            [
+              71.76558587829555,
+              65.69871975607381
+            ],
+            [
+              71.76549468318906,
+              65.69881479295556
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "93-14. Здание \n<br />(<a href=\"https://history501.github.io/#/l93/p93-14\">Подробнее</a>)",
+        "title": "93-14. Здание \n<br />(<a href=\"https://history501.github.io/#/l93/p93-14\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 1013,
+        "stroke": {
+          "color": "#ed4543",
+          "opacity": 0.9019607843137255,
+          "width": 5
+        },
+        "fill": {
+          "color": "#ed4543",
+          "opacity": 0.6
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-184",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.76468311253524,
+              65.69771556953793
+            ],
+            [
+              71.76494596901868,
+              65.69775093351515
+            ],
+            [
+              71.76497815552683,
+              65.69771556953793
+            ],
+            [
+              71.76470457020734,
+              65.69768020551226
+            ],
+            [
+              71.76468311253524,
+              65.69771556953793
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "93-15. Уборная \n<br />(<a href=\"https://history501.github.io/#/l93/p93-15\">Подробнее</a>)",
+        "title": "93-15. Уборная \n<br />(<a href=\"https://history501.github.io/#/l93/p93-15\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 1012,
+        "stroke": {
+          "color": "#ed4543",
+          "opacity": 0.9019607843137255,
+          "width": 5
+        },
+        "fill": {
+          "color": "#ed4543",
+          "opacity": 0.6
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-185",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.76685188095045,
+              65.69809095674054
+            ],
+            [
+              71.76690016071274,
+              65.69803349099548
+            ],
+            [
+              71.76676068584395,
+              65.69800917853969
+            ],
+            [
+              71.76670704166368,
+              65.69806885455161
+            ],
+            [
+              71.76685188095045,
+              65.69809095674054
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "93-16. Шизо \n<br />(<a href=\"https://history501.github.io/#/l93/p93-16\">Подробнее</a>)",
+        "title": "93-16. Шизо \n<br />(<a href=\"https://history501.github.io/#/l93/p93-16\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 1011,
+        "stroke": {
+          "color": "#ed4543",
+          "opacity": 0.9019607843137255,
+          "width": 5
+        },
+        "fill": {
+          "color": "#ed4543",
+          "opacity": 0.6
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-186",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.76597593728042,
+              65.69785481495417
+            ],
+            [
+              71.76648019257524,
+              65.69792775271067
+            ],
+            [
+              71.76641581955887,
+              65.69800069026113
+            ],
+            [
+              71.76591692868212,
+              65.69792996294252
+            ],
+            [
+              71.76597593728042,
+              65.69785481495417
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "93-17. Северный барак\n<br />(<a href=\"https://history501.github.io/#/l93/p93-17\">Подробнее</a>)",
+        "title": "93-17. Северный барак\n<br />(<a href=\"https://history501.github.io/#/l93/p93-17\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 1010,
+        "stroke": {
+          "color": "#ed4543",
+          "opacity": 0.9019607843137255,
+          "width": 5
+        },
+        "fill": {
+          "color": "#ed4543",
+          "opacity": 0.6
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-187",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.76658366004933,
+              65.69781246795702
+            ],
+            [
+              71.76678214351647,
+              65.69784120108436
+            ],
+            [
+              71.76694844047537,
+              65.69763564797903
+            ],
+            [
+              71.7667499570082,
+              65.69760691464454
+            ],
+            [
+              71.76658366004933,
+              65.69781246795702
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "93-18. Восточный барак \n<br />(<a href=\"https://history501.github.io/#/l93/p93-18\">Подробнее</a>)",
+        "title": "93-18. Восточный барак \n<br />(<a href=\"https://history501.github.io/#/l93/p93-18\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 1009,
+        "stroke": {
+          "color": "#ed4543",
+          "opacity": 0.9019607843137255,
+          "width": 5
+        },
+        "fill": {
+          "color": "#ed4543",
+          "opacity": 0.6
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-188",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.76570389549244,
+              65.69765333005732
+            ],
+            [
+              71.76577363292678,
+              65.69757818127806
+            ],
+            [
+              71.76629934589373,
+              65.69764669931179
+            ],
+            [
+              71.76622424404131,
+              65.69773068890272
+            ],
+            [
+              71.76570389549244,
+              65.69765333005732
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "93-19. Западный барак \n<br />(<a href=\"https://history501.github.io/#/l93/p93-19\">Подробнее</a>)",
+        "title": "93-19. Западный барак \n<br />(<a href=\"https://history501.github.io/#/l93/p93-19\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 1008,
+        "stroke": {
+          "color": "#ed4543",
+          "opacity": 0.9019607843137255,
+          "width": 5
+        },
+        "fill": {
+          "color": "#ed4543",
+          "opacity": 0.6
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-189",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.76512990276326,
+              65.69749419121977
+            ],
+            [
+              71.76522512118319,
+              65.6975080053814
+            ],
+            [
+              71.76520232240664,
+              65.69753508116115
+            ],
+            [
+              71.7653015641402,
+              65.69755386841503
+            ],
+            [
+              71.76538739482868,
+              65.69744556525498
+            ],
+            [
+              71.76519427577958,
+              65.69741241113555
+            ],
+            [
+              71.76512990276326,
+              65.69749419121977
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "93-20. Кухня \n<br />(<a href=\"https://history501.github.io/#/l93/p93-20\">Подробнее</a>)",
+        "title": "93-20. Кухня \n<br />(<a href=\"https://history501.github.io/#/l93/p93-20\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 1007,
+        "stroke": {
+          "color": "#ed4543",
+          "opacity": 0.9019607843137255,
+          "width": 5
+        },
+        "fill": {
+          "color": "#ed4543",
+          "opacity": 0.6
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-190",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.76507471505137,
+              65.69737739903009
+            ],
+            [
+              71.76511226597759,
+              65.69733098312838
+            ],
+            [
+              71.76540194455123,
+              65.69737518875094
+            ],
+            [
+              71.76535366478895,
+              65.6974193942978
+            ],
+            [
+              71.76507471505137,
+              65.69737739903009
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "93-21. Столовая \n<br />(<a href=\"https://history501.github.io/#/l93/p93-21\">Подробнее</a>)",
+        "title": "93-21. Столовая \n<br />(<a href=\"https://history501.github.io/#/l93/p93-21\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 1006,
+        "stroke": {
+          "color": "#ed4543",
+          "opacity": 0.9019607843137255,
+          "width": 5
+        },
+        "fill": {
+          "color": "#ed4543",
+          "opacity": 0.6
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-191",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.7672526687715,
+              65.6976824157364
+            ],
+            [
+              71.76732240620585,
+              65.69769346699867
+            ],
+            [
+              71.76726339760756,
+              65.69776198471924
+            ],
+            [
+              71.76718829575513,
+              65.69774872323914
+            ],
+            [
+              71.7672526687715,
+              65.6976824157364
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "93-22. Ларек \n<br />(<a href=\"https://history501.github.io/#/l93/p93-22\">Подробнее</a>)",
+        "title": "93-22. Ларек \n<br />(<a href=\"https://history501.github.io/#/l93/p93-22\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 1005,
+        "stroke": {
+          "color": "#ed4543",
+          "opacity": 0.9019607843137255,
+          "width": 5
+        },
+        "fill": {
+          "color": "#ed4543",
+          "opacity": 0.6
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-192",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.7680588750074,
+              65.69756270935385
+            ],
+            [
+              71.76815007011396,
+              65.69758039146045
+            ],
+            [
+              71.76822517196632,
+              65.69750082191783
+            ],
+            [
+              71.76813397685983,
+              65.69748313976402
+            ],
+            [
+              71.7680588750074,
+              65.69756270935385
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "93-23. Склад-мастерская \n<br />(<a href=\"https://history501.github.io/#/l93/p93-23\">Подробнее</a>)",
+        "title": "93-23. Склад-мастерская \n<br />(<a href=\"https://history501.github.io/#/l93/p93-23\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 1004,
+        "stroke": {
+          "color": "#ed4543",
+          "opacity": 0.9019607843137255,
+          "width": 5
+        },
+        "fill": {
+          "color": "#ed4543",
+          "opacity": 0.6
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-193",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.76758526268935,
+              65.69746359976894
+            ],
+            [
+              71.76767109337781,
+              65.69747686139554
+            ],
+            [
+              71.76757989827132,
+              65.69757853363967
+            ],
+            [
+              71.76748870316477,
+              65.6975674823282
+            ],
+            [
+              71.76758526268935,
+              65.69746359976894
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "93-24. Вахта \n<br />(<a href=\"https://history501.github.io/#/l93/p93-24\">Подробнее</a>)",
+        "title": "93-24. Вахта \n<br />(<a href=\"https://history501.github.io/#/l93/p93-24\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 1003,
+        "stroke": {
+          "color": "#ed4543",
+          "opacity": 0.9019607843137255,
+          "width": 5
+        },
+        "fill": {
+          "color": "#ed4543",
+          "opacity": 0.6
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-194",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.76693771163927,
+              65.69738367745884
+            ],
+            [
+              71.76713619510636,
+              65.69742788299116
+            ],
+            [
+              71.7673561362456,
+              65.69720685457257
+            ],
+            [
+              71.76716301719654,
+              65.69717591044295
+            ],
+            [
+              71.76693771163927,
+              65.69738367745884
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "93-25. Восточное административное здание \n<br />(<a href=\"https://history501.github.io/#/l93/p93-25\">Подробнее</a>)",
+        "title": "93-25. Восточное административное здание \n<br />(<a href=\"https://history501.github.io/#/l93/p93-25\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 1002,
+        "stroke": {
+          "color": "#ed4543",
+          "opacity": 0.9019607843137255,
+          "width": 5
+        },
+        "fill": {
+          "color": "#ed4543",
+          "opacity": 0.6
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-195",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.76589547100997,
+              65.6971077435781
+            ],
+            [
+              71.76594911519022,
+              65.69703701381289
+            ],
+            [
+              71.7661958784196,
+              65.69708343024315
+            ],
+            [
+              71.76614223423933,
+              65.69714973928447
+            ],
+            [
+              71.76589547100997,
+              65.6971077435781
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "93-26. Здание \n<br />(<a href=\"https://history501.github.io/#/l93/p93-26\">Подробнее</a>)",
+        "title": "93-26. Здание \n<br />(<a href=\"https://history501.github.io/#/l93/p93-26\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 1001,
+        "stroke": {
+          "color": "#ed4543",
+          "opacity": 0.9019607843137255,
+          "width": 5
+        },
+        "fill": {
+          "color": "#ed4543",
+          "opacity": 0.6
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "project-object-196",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.76527474204997,
+              65.69704329223781
+            ],
+            [
+              71.76541421691871,
+              65.69706539528315
+            ],
+            [
+              71.7654839543531,
+              65.69698140355652
+            ],
+            [
+              71.7653391150663,
+              65.69696151072509
+            ],
+            [
+              71.76527474204997,
+              65.69704329223781
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "93-27. Западное административное здание (не сохранилось) \n<br />(<a href=\"https://history501.github.io/#/l93/p93-27\">Подробнее</a>)",
+        "title": "93-27. Западное административное здание (не сохранилось) \n<br />(<a href=\"https://history501.github.io/#/l93/p93-27\">Подробнее</a>)",
+        "titleIsHtml": true,
+        "description": "",
+        "zIndex": 1000,
+        "stroke": {
+          "color": "#ed4543",
+          "opacity": 0.9019607843137255,
+          "width": 5
+        },
+        "fill": {
+          "color": "#ed4543",
+          "opacity": 0.6
+        }
+      }
+    }
+  ]
+}

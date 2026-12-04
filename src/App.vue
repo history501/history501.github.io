@@ -25,7 +25,7 @@
             light
             class="mainWrapBtn"
           >
-            Лагерь
+            Лагерь 93
           </v-btn>
           <v-btn
             href="/maps/"

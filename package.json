@@ -5,7 +5,8 @@
   "scripts": {
     "serve": "node scripts/build-maps.cjs && node --openssl-legacy-provider node_modules/@vue/cli-service/bin/vue-cli-service.js serve",
     "build": "node scripts/build-maps.cjs && node --openssl-legacy-provider node_modules/@vue/cli-service/bin/vue-cli-service.js build && node scripts/copy-maps.cjs",
-    "build:pages": "npm run build && node scripts/update-pages.cjs"
+    "build:pages": "npm run build && node scripts/update-pages.cjs",
+    "update:objects": "node scripts/update-project-objects.cjs && node scripts/build-maps.cjs"
   },
   "dependencies": {
     "core-js": "^3.6.5",

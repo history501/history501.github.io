@@ -7,6 +7,8 @@
 <title>Каталог карт — Север Западной Сибири</title>
 <style>__LEAFLET_CSS__.registration-warning{font-size:12px;line-height:1.4;color:#87531c;background:#fff3da;border-left:3px solid #b77a31;padding:7px 10px;margin:8px 0 0}#map-panel.is-expanded .registration-warning{font-size:11px;margin-top:5px;padding:4px 8px}</style>
 <style>
+.project-objects-controls{display:flex;flex-wrap:wrap;align-items:center;gap:8px 13px;padding:9px 13px;border-bottom:1px solid var(--line);font-size:12px}.project-objects-controls .check{gap:4px}.project-objects-controls .check input{margin-right:2px}.project-objects-controls button{padding:5px 8px;font-size:12px}.project-object-marker{background:none;border:0}.project-object-dot{display:block;width:14px;height:14px;border:2px solid white;border-radius:50%;box-shadow:0 1px 4px #0008}.project-object-title{font-weight:600;line-height:1.5;white-space:pre-line}.project-object-title a{font-weight:400}#map-panel.is-expanded>.project-objects-controls{flex:0 0 auto}
+.catalog-yandex-layer{position:absolute;pointer-events:none;background:#e0e9e1}.catalog-yandex-credits{max-width:260px;padding:3px 6px;background:#fff;color:#333;border-radius:3px;font:10px/1.4 Arial,sans-serif;text-align:right}.catalog-yandex-credits>a{display:inline-block}.catalog-yandex-credits img{display:block;width:85px;height:auto}.catalog-yandex-copyright span+span:before{content:' · '}.basemap-status{padding:8px 13px;font-size:12px;color:#547260;border-bottom:1px solid var(--line)}.basemap-status[data-state=error]{color:#8b5d24;background:#fff3da}.basemap-status[hidden]{display:none}
 :root{font-family:Segoe UI,Arial,sans-serif;color:#20343a;background:#f3f5f1;font-size:15px;color-scheme:light;--line:#d9e0d9;--green:#185f54;--muted:#5b706f}
 *{box-sizing:border-box}body{margin:0}a{color:#126c63;text-underline-offset:3px}button,input,select{font:inherit}button,a,input,select{touch-action:manipulation}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #d69235;outline-offset:3px}button{cursor:pointer}button:disabled{cursor:default;opacity:.5}button,.button{border:1px solid #c4d2cb;border-radius:7px;padding:9px 13px;background:#fff;color:#254e48;text-decoration:none;display:inline-block}button:hover,.button:hover{background:#edf5ef}button.primary,.button.primary{background:var(--green);border-color:var(--green);color:white}button.primary:hover,.button.primary:hover{background:#114b42}.wrap{width:min(1560px,100%);margin:auto;padding:0 28px}
 header{background:#193e3a;color:#fff;padding:22px 0 26px}.topline{display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:13px;color:#ccded5}.topline a{color:#e5eee8}.eyebrow{letter-spacing:.1em;text-transform:uppercase;font-size:11px;font-weight:650}h1{font-size:30px;font-weight:600;letter-spacing:-.02em;line-height:1.2;margin:20px 0 9px}header p{margin:0;line-height:1.6;color:#d0ded6;max-width:970px}.bounds{font-variant-numeric:tabular-nums;font-size:13px;color:#e6cfa7;margin-top:9px}
@@ -58,6 +60,8 @@ html.map-expanded-open,html.map-expanded-open body{overflow:hidden}
  <div class="map-grid">
   <section class="panel map-shell" id="map-panel" aria-label="Наложение выбранной карты">
    <div class="map-toolbar"><strong>Сравнение карт</strong><button id="fullscreen-map" type="button" aria-controls="map-panel" aria-pressed="false" title="Развернуть карту на весь экран">На весь экран</button><button id="fit" type="button">Весь полигон</button><button id="clear-point" type="button" disabled>Убрать точку</button><label class="check"><input id="overlay-toggle" type="checkbox" checked disabled>Наложение</label><label class="check"><input id="footprints" type="checkbox">Рамки листов</label></div>
+   <div id="basemap-status" class="basemap-status" role="status" hidden></div>
+   <div class="project-objects-controls"><label class="check"><input id="project-objects-toggle" type="checkbox">Объекты 501-й стройки <span id="project-objects-count"></span></label><button id="fit-project-objects" type="button">К объектам</button><a id="project-objects-source" target="_blank" rel="noopener noreferrer">В Яндексе ↗</a></div>
    <div class="overlay-controls">
     <div class="overlay-choice"><label class="field">Выбранная карта<select id="overlay-map"><option value="">Выберите карту из каталога</option></select></label><button type="button" id="fit-overlay" disabled>К выбранной карте</button></div>
     <div class="opacity-control"><label for="overlay-opacity">Прозрачность</label><input id="overlay-opacity" aria-label="Прозрачность выбранной карты" type="range" min="0" max="100" value="35" step="1" disabled><output id="opacity-value" for="overlay-opacity">35%</output></div>
@@ -86,6 +90,9 @@ html.map-expanded-open,html.map-expanded-open body{overflow:hidden}
 <script>__LEAFLET_JS__</script>
 <script>__OVERLAY_JS__</script>
 <script>__FULLSCREEN_JS__</script>
+<script>__YANDEX_JS__</script>
+<script>__PROJECT_OBJECTS_JS__</script>
+<script type="application/json" id="project-objects-data">__PROJECT_OBJECTS_DATA__</script>
 <script type="application/json" id="catalog-data">__DATA__</script>
 <script>
 (() => {
@@ -104,7 +111,26 @@ html.map-expanded-open,html.map-expanded-open body{overflow:hidden}
  const osm=L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'});
  const topo=L.tileLayer('https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}',{maxZoom:19,attribution:'Esri и поставщики данных'}).addTo(map);
  const satellite=L.tileLayer('https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:19,attribution:'Esri, Vantor, Earthstar Geographics'});
- L.control.layers({'Географическая карта':topo,'OpenStreetMap':osm,'Спутник':satellite},null,{collapsed:true}).addTo(map);
+ // Browser API key: restrict its HTTP Referer to the site domain and localhost.
+ const yandexOptions={apiKey:'ad06e124-cc10-48a3-9d31-077c59431273',logoUrl:'yandex-logo.svg'};
+ const yandexMap=new CatalogYandexLayer({...yandexOptions,type:'yandex#map'});
+ const yandexSatellite=new CatalogYandexLayer({...yandexOptions,type:'yandex#satellite'});
+ const baseLayers={'Географическая карта':topo,'OpenStreetMap':osm,'Спутник Esri':satellite,'Яндекс · схема':yandexMap,'Яндекс · спутник':yandexSatellite};
+ L.control.layers(baseLayers,null,{collapsed:true}).addTo(map);
+ let previousBasemap=topo;
+ const basemapStatus=$('basemap-status');
+ map.on('baselayerchange',e=>{
+  if(!(e.layer instanceof CatalogYandexLayer)){previousBasemap=e.layer;basemapStatus.hidden=true;}
+ });
+ for(const layer of [yandexMap,yandexSatellite]){
+  layer.on('loading',()=>{basemapStatus.hidden=false;basemapStatus.dataset.state='loading';basemapStatus.textContent='Загружаю подложку Яндекса…';});
+  layer.on('load',()=>{basemapStatus.hidden=true;});
+  layer.on('error',()=>{
+   map.removeLayer(layer);previousBasemap.addTo(map);
+   basemapStatus.hidden=false;basemapStatus.dataset.state='error';
+   basemapStatus.textContent='Подложка Яндекса недоступна. Включена предыдущая подложка; попробуйте выбрать Яндекс ещё раз.';
+  });
+ }
  L.control.scale({imperial:false,position:'bottomleft'}).addTo(map);
  const study=L.geoJSON(data.polygon,{style:{color:'#aa4238',weight:2.5,fillOpacity:0,interactive:false}}).addTo(map);
  const footprints=L.featureGroup().addTo(map), selection=L.featureGroup().addTo(map), pointLayer=L.featureGroup().addTo(map);
@@ -113,6 +139,15 @@ html.map-expanded-open,html.map-expanded-open body{overflow:hidden}
  let point=null,selectedId=null,visible=[];
  const lakeOutline=data.lake_check?L.geoJSON(data.lake_check,{style:{color:'#d84329',weight:1.7,fillOpacity:0,interactive:false}}):null;
  const rasterPane=map.createPane('historicalRaster');rasterPane.style.zIndex=350;
+ const projectObjectsData=JSON.parse($('project-objects-data').textContent);
+ const projectObjects=createProjectObjectsLayer(projectObjectsData,map);
+ $('project-objects-count').textContent=' ('+projectObjectsData.features.length+')';
+ $('project-objects-source').href=projectObjectsData.source.url;
+ $('project-objects-toggle').onchange=()=>{if($('project-objects-toggle').checked)projectObjects.addTo(map);else map.removeLayer(projectObjects);};
+ $('fit-project-objects').onclick=()=>{
+  $('project-objects-toggle').checked=true;projectObjects.addTo(map);
+  map.fitBounds(projectObjects.getBounds(),{padding:[24,24],maxZoom:12});
+ };
  let activeLayer=null,overlayVersion=0,overlayState={id:null,status:'idle'},detailedCandidateId=null;
  function updateLakeReference(){
   const available=lakeOutline&&map.getZoom()>=10.5&&map.getBounds().intersects(lakeOutline.getBounds());
@@ -278,7 +313,7 @@ html.map-expanded-open,html.map-expanded-open body{overflow:hidden}
  if(urlParams.get('focus')==='nadym')map.setView([65.53,72.52],10,{animate:false});
  if(urlParams.get('focus')==='lake'){$('lake-outline').checked=true;map.setView([65.52423,72.52784],13.5,{animate:false});}
  updateDetailWarning();updateLakeReference();
- window.mapCatalog={map,data,get visible(){return visible;},get point(){return point;},get selectedId(){return selectedId;},get activeOverlay(){return activeLayer;},get overlayState(){return overlayState;},setPoint,clearPoint,select,clipped,years};
+ window.mapCatalog={map,data,projectObjects,get visible(){return visible;},get point(){return point;},get selectedId(){return selectedId;},get activeOverlay(){return activeLayer;},get overlayState(){return overlayState;},setPoint,clearPoint,select,clipped,years};
  window.mapCatalog.fullscreen=initCatalogFullscreen(map,$('map-panel'),$('fullscreen-map'));
 })();
 </script>
